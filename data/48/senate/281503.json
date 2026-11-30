@@ -176,7 +176,7 @@
   {
    "category": "real-estate",
    "fields": {
-    "location": "Kew, VIC",
+    "location": "Melbourne, VIC",
     "purpose": "Residential"
    },
    "holder": "unspecified",
@@ -298,10 +298,10 @@
  "parliament": 48,
  "party": "Australian Labor Party",
  "source": {
-  "fetched_at": "2026-11-06T17:19:11Z",
+  "fetched_at": "2026-11-30T17:12:27Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/281503.json",
-  "sha256": "ca375b92649c0758d344b4caeeabde8cca9e8db45022a76caa5d820f9ed1d147",
+  "sha256": "b95a7ab8c40ea89fed5183ae8024ba6047ef28fb101f65dc73467cf91d28037c",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=281503"
  },
  "state": "Victoria"

@@ -197,6 +197,17 @@
    "kind": "addition",
    "sequence": 18,
    "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-11-30",
+   "date_submitted": "2026-11-30",
+   "details": "Hosted as a guest on 12 November 2026 to a luncheon from the Don Dunstan Foundation.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 19,
+   "source_id": null
   }
  ],
  "aph_id": "HWK",
@@ -341,15 +352,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-10-16",
+ "last_updated": "2026-11-30",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-10-16T17:05:43Z",
+  "fetched_at": "2026-11-30T17:12:44Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/HWK.pdf",
-  "sha256": "20eef45547ddced4f094424491c922839ca34b073bef203de27d602a16d79d73",
+  "sha256": "7220b20ab969f9f026cc82c54584cf5410ade090e75f90c5c8ad3de024fbbf09",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/HWK/statement/48"
  },
  "state": "SA"

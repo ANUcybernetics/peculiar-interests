@@ -208,6 +208,28 @@
    "kind": "addition",
    "sequence": 19,
    "source_id": "d0b3548d-0bd7-f111-a05b-7ced8da0b973"
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": null,
+   "date_submitted": "2026-11-27",
+   "details": "Four return travel fares for the Inaugural Jetstar flight between Western Sydney International Airport and Gold Coast Airport on 25th October 2026.",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 20,
+   "source_id": "3a8fc0c5-45ec-f111-84e7-00224893f414"
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": null,
+   "date_submitted": "2026-11-27",
+   "details": "2 tickets and hospitality to the Lexus Melbourne Cup courtesy of Lexus Australia on 3 November 2026.",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 21,
+   "source_id": "bb6cc2ca-45ec-f111-84e7-7ced8dd1428e"
   }
  ],
  "aph_id": "I0N",
@@ -492,15 +514,15 @@
    "source_id": "f164e705-bd7c-f011-b4cc-6045bdc323b4"
   }
  ],
- "last_updated": "2026-10-30",
+ "last_updated": "2026-11-27",
  "notes": [],
  "parliament": 48,
  "party": "Australian Labor Party",
  "source": {
-  "fetched_at": "2026-11-11T17:23:05Z",
+  "fetched_at": "2026-11-30T17:12:27Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/I0N.json",
-  "sha256": "440412ae8211439eb82f6a6e60ce71354555006363670f91b4e03344a98f8501",
+  "sha256": "f50d8d6f48de3b875e17d90161704c4058039477714fec09b853e418d5191479",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=I0N"
  },
  "state": "South Australia"

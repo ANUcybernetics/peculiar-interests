@@ -17,7 +17,7 @@
   {
    "category": "real-estate",
    "fields": {
-    "location": "Beaconsfield, NSW",
+    "location": "Sydney, NSW",
     "purpose": "Place of residence - joint owned with spouse"
    },
    "holder": "unspecified",
@@ -26,7 +26,7 @@
   {
    "category": "real-estate",
    "fields": {
-    "location": "Beaconsfield, NSW",
+    "location": "Sydney, NSW",
     "purpose": "Investment - joint owned with spouse"
    },
    "holder": "unspecified",
@@ -97,7 +97,7 @@
   {
    "category": "other-income",
    "fields": {
-    "nature": "Income from rental property - Beaconsfield NSW"
+    "nature": "Income from rental property - Sydney NSW"
    },
    "holder": "unspecified",
    "source_id": "14b5abd7-ce7c-f011-b4cb-000d3ad253b4"
@@ -196,10 +196,10 @@
  "parliament": 48,
  "party": "Australian Greens",
  "source": {
-  "fetched_at": "2026-09-07T08:12:21Z",
+  "fetched_at": "2026-11-30T17:12:27Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/250362.json",
-  "sha256": "4274064d58915c42c839ff827686f46fc75cf997e9f80834043f96a05597e40c",
+  "sha256": "f4c6e842e8b0d9f02527f45e7dae8a6e81ae8cca21fbf876d940cc1810290645",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=250362"
  },
  "state": "New South Wales"

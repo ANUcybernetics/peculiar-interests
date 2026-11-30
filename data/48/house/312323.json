@@ -307,6 +307,17 @@
    "kind": "addition",
    "sequence": 28,
    "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-11-30",
+   "date_submitted": "2026-11-30",
+   "details": "Unrequested flight upgrade from Qantas on 27/11/2026",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 29,
+   "source_id": null
   }
  ],
  "aph_id": "312323",
@@ -717,15 +728,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-11-16",
+ "last_updated": "2026-11-30",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-11-16T17:24:27Z",
+  "fetched_at": "2026-11-30T17:12:44Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/312323.pdf",
-  "sha256": "b5e029ad30ff48e25d86cad00f1f809a4ef28dbc766138a29beaa8f75b425032",
+  "sha256": "2abaa44a8c7f2d97c3144fd04aa0a57dc65de579c109072dc48c29a1dac810b3",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/312323/statement/48"
  },
  "state": "QLD"

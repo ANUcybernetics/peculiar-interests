@@ -150,7 +150,7 @@
   {
    "category": "real-estate",
    "fields": {
-    "location": "Camperdown, NSW",
+    "location": "Sydney, NSW",
     "purpose": "Residence"
    },
    "holder": "unspecified",
@@ -159,7 +159,7 @@
   {
    "category": "real-estate",
    "fields": {
-    "location": "Currarong, NSW",
+    "location": "South Coast, NSW",
     "purpose": "Holiday house and investment property"
    },
    "holder": "unspecified",
@@ -290,10 +290,10 @@
  "parliament": 48,
  "party": "Australian Labor Party",
  "source": {
-  "fetched_at": "2026-10-14T17:01:44Z",
+  "fetched_at": "2026-11-30T17:12:27Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/16913.json",
-  "sha256": "a4017c0a0f316ca3bbf11ca8667de8bbbcf50cd30bd799607178bb270eb4c80b",
+  "sha256": "a2faec37848bd26e94333d2d6fe4365ee77aefd3fe70dc6706fd8c6cd4d5c251",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=16913"
  },
  "state": "New South Wales"

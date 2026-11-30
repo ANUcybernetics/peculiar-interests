@@ -87,6 +87,17 @@
    "kind": "deletion",
    "sequence": 8,
    "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-11-30",
+   "date_submitted": "2026-11-30",
+   "details": "Foo Fighters concert tickets, valued at $518 from Newcastle Airport on 12/11/2026.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 9,
+   "source_id": null
   }
  ],
  "aph_id": "264170",
@@ -607,15 +618,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-09-21",
+ "last_updated": "2026-11-30",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-09-21T18:13:07Z",
+  "fetched_at": "2026-11-30T17:12:44Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/264170.pdf",
-  "sha256": "284f590bbe622543d6ade758b5d60e251d409ed268192bc06fb10c0ea8acdfe2",
+  "sha256": "94941d02069ff8393c20baf8beafa3a5bb2b3b1963ae3d89fe2283f022f78321",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/264170/statement/48"
  },
  "state": "NSW"

@@ -186,6 +186,17 @@
    "kind": "addition",
    "sequence": 17,
    "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-11-30",
+   "date_submitted": "2026-11-30",
+   "details": "2 x tickets to cricket match and hospitality from Cricket Australia.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 18,
+   "source_id": null
   }
  ],
  "aph_id": "193430",
@@ -661,15 +672,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-09-28",
+ "last_updated": "2026-11-30",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-09-28T18:08:50Z",
+  "fetched_at": "2026-11-30T17:12:44Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/193430.pdf",
-  "sha256": "1e7e346b0a09fcdf3993d0d371ff8a6152a09d51a3c4d9e452221018700fcb0e",
+  "sha256": "c2964ae14b8bf5ec10a4de162e1f2a2f8af6bc83200aa0ec7a3f75d13fefba5b",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/193430/statement/48"
  },
  "state": "VIC"

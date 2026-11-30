@@ -71,7 +71,7 @@
   "interests": [
    {
     "id": "14b5abd7-ce7c-f011-b4cb-000d3ad253b4",
-    "nameOfIncome": "Income from rental property - Beaconsfield NSW\n"
+    "nameOfIncome": "Income from rental property - Sydney NSW"
    }
   ]
  },
@@ -105,12 +105,12 @@
   "interests": [
    {
     "id": "1ab5abd7-ce7c-f011-b4cb-000d3ad253b4",
-    "location": "Beaconsfield, NSW",
+    "location": "Sydney, NSW",
     "purposeForWhichOwned": "Place of residence - joint owned with spouse"
    },
    {
     "id": "1cb5abd7-ce7c-f011-b4cb-000d3ad253b4",
-    "location": "Beaconsfield, NSW",
+    "location": "Sydney, NSW",
     "purposeForWhichOwned": "Investment - joint owned with spouse"
    }
   ]
@@ -148,7 +148,7 @@
  "senatorInterestStatement": {
   "electorateState": "New South Wales",
   "id": "e2b4abd7-ce7c-f011-b4cb-000d3ad253b4",
-  "lastDateUpdated": "8/19/2025 5:36:07 PM",
+  "lastDateUpdated": "8/19/2025 3:45:18 PM",
   "lodgementDate": "8/19/2025 3:05:12 PM",
   "publishNotes": false,
   "senatorName": "Faruqi, Mehreen",

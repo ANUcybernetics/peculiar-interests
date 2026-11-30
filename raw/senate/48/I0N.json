@@ -187,7 +187,7 @@
  "senatorInterestStatement": {
   "electorateState": "South Australia",
   "id": "b564e705-bd7c-f011-b4cc-6045bdc323b4",
-  "lastDateUpdated": "10/30/2026 2:39:19 PM",
+  "lastDateUpdated": "11/27/2026 10:17:46 AM",
   "lodgementDate": "8/18/2025 4:54:05 PM",
   "publishNotes": false,
   "senatorName": "Farrell, Don",
@@ -213,6 +213,12 @@
     "createdOn": "2026-10-26T21:00:00Z",
     "details": "Clare Valley Festival of the Lamb Dinner courtesy of the Mintaro Progress Association on 24 September 2026.",
     "id": "391abb20-8ed1-f111-a059-00224893e2bc"
+   },
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-11-27T05:00:00Z",
+    "details": "Four return travel fares for the Inaugural Jetstar flight between Western Sydney International Airport and Gold Coast Airport on 25th October 2026.",
+    "id": "3a8fc0c5-45ec-f111-84e7-00224893f414"
    },
    {
     "alterationType": "Addition",
@@ -303,6 +309,12 @@
     "createdOn": "2026-10-30T06:00:00Z",
     "details": "Ground transport for the G20 Trade Ministers Meeting, courtesy of the United States Trade Representative from 29th September to 1st October 2026.",
     "id": "d0b3548d-0bd7-f111-a05b-7ced8da0b973"
+   },
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-11-27T05:30:00Z",
+    "details": "2 tickets and hospitality to the Lexus Melbourne Cup courtesy of Lexus Australia on 3 November 2026.",
+    "id": "bb6cc2ca-45ec-f111-84e7-7ced8dd1428e"
    },
    {
     "alterationType": "Addition",
