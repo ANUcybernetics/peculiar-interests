@@ -417,6 +417,17 @@
    "kind": "addition",
    "sequence": 38,
    "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-01",
+   "date_submitted": "2026-12-01",
+   "details": "Tickets and hospitality to 2026 Rugby League World Cup Final as guest of the NRL.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 39,
+   "source_id": null
   }
  ],
  "aph_id": "264121",
@@ -651,15 +662,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-09-30",
+ "last_updated": "2026-12-01",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-10-01T18:10:23Z",
+  "fetched_at": "2026-12-01T17:24:00Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/264121.pdf",
-  "sha256": "0e9d1c0cd81203070fac18aec625d6cb7b4e9b5d4d972889171b28f99bb014e2",
+  "sha256": "6538e6330e363aa3a4dde067352058b760f36057b2749524887d4ea4a95562f2",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/264121/statement/48"
  },
  "state": "QLD"

@@ -2,7 +2,7 @@
  "alterations": [],
  "aph_id": "324140",
  "chamber": "senate",
- "date_lodged": "2026-09-11",
+ "date_lodged": "2026-09-12",
  "display_name": "Gatenby, Chris",
  "electorate": null,
  "extraction": {
@@ -20,7 +20,7 @@
     "company": "CBA"
    },
    "holder": "unspecified",
-   "source_id": "a87d27ac-d2af-f111-aaac-70a8a553fe6c"
+   "source_id": "846acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "shareholdings",
@@ -28,7 +28,7 @@
     "company": "Alcoa"
    },
    "holder": "unspecified",
-   "source_id": "677099b2-d2af-f111-aaac-70a8a553fe6c"
+   "source_id": "866acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "shareholdings",
@@ -36,7 +36,7 @@
     "company": "Doge/Bitcoin"
    },
    "holder": "unspecified",
-   "source_id": "a3d08eb9-d2af-f111-aaac-70a8a553fe6c"
+   "source_id": "886acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "real-estate",
@@ -45,7 +45,7 @@
     "purpose": "Residence (joint with spouse)"
    },
    "holder": "unspecified",
-   "source_id": "311ce1df-d2af-f111-aaac-70a8a553fe6c"
+   "source_id": "766acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "real-estate",
@@ -54,7 +54,7 @@
     "purpose": "Investment property (with spouse)"
    },
    "holder": "unspecified",
-   "source_id": "dabd74ec-d2af-f111-aaac-70a8a553fe6c"
+   "source_id": "786acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "real-estate",
@@ -63,7 +63,7 @@
     "purpose": "Investment property (with spouse)"
    },
    "holder": "unspecified",
-   "source_id": "c46916f3-d2af-f111-aaac-70a8a553fe6c"
+   "source_id": "7a6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "real-estate",
@@ -72,7 +72,7 @@
     "purpose": "Investment property (with spouse)"
    },
    "holder": "unspecified",
-   "source_id": "f24030f9-d2af-f111-aaac-70a8a553fe6c"
+   "source_id": "7c6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "liabilities",
@@ -81,7 +81,7 @@
     "nature": "Mortgage on residence"
    },
    "holder": "unspecified",
-   "source_id": "7668b20b-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "346acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "liabilities",
@@ -90,7 +90,7 @@
     "nature": "Mortgage on investment properties x 3"
    },
    "holder": "unspecified",
-   "source_id": "219ba811-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "366acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "liabilities",
@@ -99,7 +99,7 @@
     "nature": "Credit card"
    },
    "holder": "unspecified",
-   "source_id": "0c84b81d-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "386acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "accounts",
@@ -108,7 +108,7 @@
     "nature": "Savings"
    },
    "holder": "unspecified",
-   "source_id": "a164672b-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "7e6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "accounts",
@@ -117,7 +117,7 @@
     "nature": "Cash investment"
    },
    "holder": "unspecified",
-   "source_id": "cfd96d37-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "7f6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "accounts",
@@ -126,7 +126,7 @@
     "nature": "Share trading"
    },
    "holder": "unspecified",
-   "source_id": "cc95663d-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "806acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "accounts",
@@ -135,7 +135,7 @@
     "nature": "Offset"
    },
    "holder": "unspecified",
-   "source_id": "8f727b4f-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "816acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "accounts",
@@ -144,7 +144,7 @@
     "nature": "Savings"
    },
    "holder": "unspecified",
-   "source_id": "49a97855-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "826acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "accounts",
@@ -153,15 +153,15 @@
     "nature": "Savings (joint with family)"
    },
    "holder": "unspecified",
-   "source_id": "e49cf45b-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "836acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "other-assets",
    "fields": {
-    "nature": "Life Insurance – AIA"
+    "nature": "Life insurance – AIA"
    },
    "holder": "unspecified",
-   "source_id": "df041368-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "636acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "other-assets",
@@ -169,7 +169,7 @@
     "nature": "Private Pension (UK) – Scottish Widows"
    },
    "holder": "unspecified",
-   "source_id": "2fc12c6e-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "656acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "other-assets",
@@ -177,7 +177,7 @@
     "nature": "Private Pension (UK) – AVIVA"
    },
    "holder": "unspecified",
-   "source_id": "72c12c6e-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "676acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "other-assets",
@@ -185,7 +185,7 @@
     "nature": "Superannuation – Guild Group (Life, TPD, IP)"
    },
    "holder": "unspecified",
-   "source_id": "a5249f74-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "6a6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "other-assets",
@@ -193,7 +193,7 @@
     "nature": "Superannuation – PSSAP (Life, TPD)"
    },
    "holder": "unspecified",
-   "source_id": "1db7327b-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "6d6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "other-assets",
@@ -201,7 +201,7 @@
     "nature": "Potential Future National Insurance Pension (UK)"
    },
    "holder": "unspecified",
-   "source_id": "9ca17e81-d3af-f111-aaac-70a8a553fe6c"
+   "source_id": "6f6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "other-assets",
@@ -209,7 +209,7 @@
     "nature": "Motor vehicle"
    },
    "holder": "unspecified",
-   "source_id": "73fe3c29-d4af-f111-aaac-70a8a553fe6c"
+   "source_id": "726acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "other-income",
@@ -217,7 +217,7 @@
     "nature": "Rental income from investment properties"
    },
    "holder": "unspecified",
-   "source_id": "0cae5a36-d4af-f111-aaac-70a8a553fe6c"
+   "source_id": "746acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -225,7 +225,7 @@
     "organisation": "Vice-President, Trevallyn Branch, Tasmanian Division of the Liberal Party"
    },
    "holder": "unspecified",
-   "source_id": "62362449-d4af-f111-aaac-70a8a553fe6c"
+   "source_id": "3a6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -233,7 +233,7 @@
     "organisation": "Bass Electorate Executive, Tasmanian Division of the Liberal Party"
    },
    "holder": "unspecified",
-   "source_id": "481c1f4f-d4af-f111-aaac-70a8a553fe6c"
+   "source_id": "3c6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -241,7 +241,7 @@
     "organisation": "Fellow, Institute of Managers and Leaders"
    },
    "holder": "unspecified",
-   "source_id": "2a789615-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "3e6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -249,7 +249,7 @@
     "organisation": "Life Member, Midland Agricultural Association"
    },
    "holder": "unspecified",
-   "source_id": "40789615-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "406acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -257,7 +257,7 @@
     "organisation": "Donor, Tasmanian Division of the Liberal Party"
    },
    "holder": "unspecified",
-   "source_id": "d69dbe1b-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "426acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -265,7 +265,7 @@
     "organisation": "Donor, ‘Partner’, Gatenby Investment Trust"
    },
    "holder": "unspecified",
-   "source_id": "8cfc4822-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "446acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -273,7 +273,7 @@
     "organisation": "Member, Liberal Party of Australia (Tas Division)"
    },
    "holder": "unspecified",
-   "source_id": "8e704528-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "466acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -281,7 +281,7 @@
     "organisation": "Member, Launceston Chamber of Commerce"
    },
    "holder": "unspecified",
-   "source_id": "c0704528-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "486acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -289,7 +289,7 @@
     "organisation": "Member, North Melbourne Football Club"
    },
    "holder": "unspecified",
-   "source_id": "07a24e2e-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "4a6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -297,7 +297,7 @@
     "organisation": "Member, Tasmania Devils Football Club"
    },
    "holder": "unspecified",
-   "source_id": "34a24e2e-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "4c6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -305,7 +305,7 @@
     "organisation": "Member, Tasmanian Online Lions Club"
    },
    "holder": "unspecified",
-   "source_id": "ace8d984-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "4e6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -313,7 +313,7 @@
     "organisation": "Member, Harvest Market, Launceston"
    },
    "holder": "unspecified",
-   "source_id": "e6d33a8b-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "506acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -321,7 +321,7 @@
     "organisation": "Member, Tasmanian Turf Club"
    },
    "holder": "unspecified",
-   "source_id": "00d43a8b-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "526acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -329,7 +329,7 @@
     "organisation": "Member, Melbourne Cricket Club"
    },
    "holder": "unspecified",
-   "source_id": "70c88e91-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "546acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -337,7 +337,7 @@
     "organisation": "Member, Old Launcestonians Football Club Social"
    },
    "holder": "unspecified",
-   "source_id": "1468f797-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "566acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -345,7 +345,7 @@
     "organisation": "Associate Member, Northern Midlands Business Association (free)"
    },
    "holder": "unspecified",
-   "source_id": "5468f797-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "586acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -353,7 +353,7 @@
     "organisation": "Member, The Launceston Club"
    },
    "holder": "unspecified",
-   "source_id": "f85cf29d-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "5a6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -361,7 +361,7 @@
     "organisation": "Member, Friends of QVMAG"
    },
    "holder": "unspecified",
-   "source_id": "a963fba3-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "5c6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -369,7 +369,7 @@
     "organisation": "Old Geelong Grammarian"
    },
    "holder": "unspecified",
-   "source_id": "552e34aa-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "5e6acdab-47ed-f111-84e7-7ced8dd1428e"
   },
   {
    "category": "memberships",
@@ -377,18 +377,18 @@
     "organisation": "Old Launcestonian"
    },
    "holder": "unspecified",
-   "source_id": "972e34aa-d5af-f111-aaac-70a8a553fe6c"
+   "source_id": "616acdab-47ed-f111-84e7-7ced8dd1428e"
   }
  ],
- "last_updated": "2026-09-14",
+ "last_updated": "2026-09-12",
  "notes": [],
  "parliament": 48,
  "party": "Liberal Party of Australia",
  "source": {
-  "fetched_at": "2026-09-14T18:10:27Z",
+  "fetched_at": "2026-12-01T17:23:44Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/324140.json",
-  "sha256": "b4db351f5f83e261594014db5ae56cbc0bccadcd28082f46480cf2dc904c4bff",
+  "sha256": "feb6a15a404b54ad29c927328072e26022b37508456f252e87a6cd6be14cf43b",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=324140"
  },
  "state": "Tasmania"
