@@ -1,5 +1,50 @@
 {
- "alterations": [],
+ "alterations": [
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-01",
+   "details": "Donor, ‘Companion’, Gatenby Investment Fund",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 1,
+   "source_id": "9ba3b555-d2ed-f111-84e7-7ced8dd1428e"
+  },
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-01",
+   "details": "Vice-President, Trevallyn Branch, Tasmanian Division of the Liberal Party",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "deletion",
+   "sequence": 2,
+   "source_id": "a0a3b555-d2ed-f111-84e7-7ced8dd1428e"
+  },
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-01",
+   "details": "Member, Harvest Market, Launceston",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "deletion",
+   "sequence": 3,
+   "source_id": "a5a3b555-d2ed-f111-84e7-7ced8dd1428e"
+  },
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-01",
+   "details": "Donor, ‘Partner’, Gatenby Investment Trust",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "deletion",
+   "sequence": 4,
+   "source_id": "aaa3b555-d2ed-f111-84e7-7ced8dd1428e"
+  }
+ ],
  "aph_id": "324140",
  "chamber": "senate",
  "date_lodged": "2026-09-12",
@@ -380,15 +425,15 @@
    "source_id": "616acdab-47ed-f111-84e7-7ced8dd1428e"
   }
  ],
- "last_updated": "2026-09-12",
+ "last_updated": "2026-12-02",
  "notes": [],
  "parliament": 48,
  "party": "Liberal Party of Australia",
  "source": {
-  "fetched_at": "2026-12-01T17:23:44Z",
+  "fetched_at": "2026-12-02T17:29:27Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/324140.json",
-  "sha256": "feb6a15a404b54ad29c927328072e26022b37508456f252e87a6cd6be14cf43b",
+  "sha256": "9e717c30ee97e4ae16faf5f8616f3b9bd4b9e5306ed8ea8c19f24eac5247aefc",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=324140"
  },
  "state": "Tasmania"

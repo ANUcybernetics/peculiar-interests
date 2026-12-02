@@ -29,7 +29,32 @@
   ]
  },
  "officeHolderDonating": {
-  "alterations": [],
+  "alterations": [
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-01T02:30:00Z",
+    "details": "Donor, ‘Companion’, Gatenby Investment Fund",
+    "id": "9ba3b555-d2ed-f111-84e7-7ced8dd1428e"
+   },
+   {
+    "alterationType": "Deletion",
+    "createdOn": "2026-12-01T03:00:00Z",
+    "details": "Vice-President, Trevallyn Branch, Tasmanian Division of the Liberal Party",
+    "id": "a0a3b555-d2ed-f111-84e7-7ced8dd1428e"
+   },
+   {
+    "alterationType": "Deletion",
+    "createdOn": "2026-12-01T03:30:00Z",
+    "details": "Member, Harvest Market, Launceston",
+    "id": "a5a3b555-d2ed-f111-84e7-7ced8dd1428e"
+   },
+   {
+    "alterationType": "Deletion",
+    "createdOn": "2026-12-01T06:00:00Z",
+    "details": "Donor, ‘Partner’, Gatenby Investment Trust",
+    "id": "aaa3b555-d2ed-f111-84e7-7ced8dd1428e"
+   }
+  ],
   "interests": [
    {
     "id": "3a6acdab-47ed-f111-84e7-7ced8dd1428e",
@@ -230,7 +255,7 @@
  "senatorInterestStatement": {
   "electorateState": "Tasmania",
   "id": "2f6acdab-47ed-f111-84e7-7ced8dd1428e",
-  "lastDateUpdated": "9/12/2026 4:27:37 PM",
+  "lastDateUpdated": "12/2/2026 11:29:48 AM",
   "lodgementDate": "9/12/2026 12:00:00 AM",
   "publishNotes": false,
   "senatorName": "Gatenby, Chris",

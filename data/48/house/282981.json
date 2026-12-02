@@ -186,6 +186,28 @@
    "kind": "addition",
    "sequence": 17,
    "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-02",
+   "date_submitted": "2026-12-02",
+   "details": "18/11/2026 - 1 x Ticket to Aria Awards",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 18,
+   "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-02",
+   "date_submitted": "2026-12-02",
+   "details": "21/11/2026 - 1 x Ticket to Gold Coast Business Excellence Awards",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 19,
+   "source_id": null
   }
  ],
  "aph_id": "282981",
@@ -537,15 +559,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-11-18",
+ "last_updated": "2026-12-02",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-11-18T17:06:31Z",
+  "fetched_at": "2026-12-02T17:29:39Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/282981.pdf",
-  "sha256": "9f798bc27d888fb646fe83229ac41ee09edf09bee6bf91607f78d09c46e2e040",
+  "sha256": "80651f6a34e965b4412a68a47eca6497793dcf45a1f1e1bfdf8f2935db9af758",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/282981/statement/48"
  },
  "state": "QLD"
