@@ -109,6 +109,28 @@
    "kind": "addition",
    "sequence": 10,
    "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-04",
+   "date_submitted": "2026-12-04",
+   "details": "Tickets to NRL Grand Final on Sunday, 4 October 2026",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 11,
+   "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-12-04",
+   "date_submitted": "2026-12-04",
+   "details": "Melbourne Cup Tickets and hospitality supplied by Tabcorp",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 12,
+   "source_id": null
   }
  ],
  "aph_id": "219646",
@@ -123,7 +145,7 @@
  },
  "family_name": "McCormack",
  "given_names": "Michael",
- "honorific": null,
+ "honorific": "Hon",
  "interests": [
   {
    "category": "shareholdings",
@@ -431,16 +453,16 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-09-11",
+ "last_updated": "2026-12-04",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-09-11T18:23:31Z",
+  "fetched_at": "2026-12-04T17:20:27Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/219646.pdf",
-  "sha256": "cbe3295f5137ba9ad49510d5730dcb09e4c2c80ee5e66cf57793f662d4ca3165",
+  "sha256": "fda46617ac17dbdc014624df1a324719f5f79ce73ea4299cbe653e32bc753ef7",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/219646/statement/48"
  },
- "state": null
+ "state": "NSW"
 }

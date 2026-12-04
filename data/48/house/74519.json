@@ -373,6 +373,17 @@
    "kind": "addition",
    "sequence": 34,
    "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-12-04",
+   "date_submitted": "2026-12-04",
+   "details": "Room upgrade at Shangri-La Sydney during my stay dated Monday, 30 November 2026 to Wednesday, 2 December 2026.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 35,
+   "source_id": null
   }
  ],
  "aph_id": "74519",
@@ -667,15 +678,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-11-25",
+ "last_updated": "2026-12-04",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-11-25T17:21:40Z",
+  "fetched_at": "2026-12-04T17:20:27Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/74519.pdf",
-  "sha256": "eaee7904c0e96ecfbd4716be71312d8c3b5a785e8d817793a9ebaff742823e95",
+  "sha256": "ce774bdc36f07bf23e9162966db94d0cc33d5fdf85104bf2d9709e84ae54520e",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/74519/statement/48"
  },
  "state": "WA"
