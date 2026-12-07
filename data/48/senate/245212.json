@@ -98,6 +98,28 @@
    "kind": "addition",
    "sequence": 9,
    "source_id": "d34c3502-b6c2-f111-aaaf-7ced8da2d8e0"
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": null,
+   "date_submitted": "2026-12-04",
+   "details": "The Alliance for Responsible Citizenship Ltd. provided economy class airfares from\nSydney to Tokyo on 18 November 2026 and return on 20 November 2026; two\nnights’ accommodation including meals in Tokyo on 18 and 19 November 2026; and\nground transport to and from airport, accommodation, and meetings on 18, 19 and\n20 November 2026",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 10,
+   "source_id": "41c723e7-c5f1-f111-84eb-7ced8da0b973"
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": null,
+   "date_submitted": "2026-12-04",
+   "details": "A variety of seafood and alcoholic and non-alcoholic beverages supplied for the\nNationals Seafood BBQ luncheon held at Parliament House, Canberra on 26\nNovember 2026.\nSeafood supplied by: Austral Fisheries, Geraldton Fishermen’s Cooperative (Brolos\nLobster), Koorana Crocodile Farm, Neil Green, Silver Sea Seafoods, Southern Sea\nEagles, Sydney Fish Market.\nBeverages supplied by: Retail Guild of Australia Inc",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 11,
+   "source_id": "5bc723e7-c5f1-f111-84eb-7ced8da0b973"
   }
  ],
  "aph_id": "245212",
@@ -231,15 +253,15 @@
    "source_id": "dc15dfcb-ce7c-f011-b4cc-6045bdc2966c"
   }
  ],
- "last_updated": "2026-10-08",
+ "last_updated": "2026-12-07",
  "notes": [],
  "parliament": 48,
  "party": "The Nationals",
  "source": {
-  "fetched_at": "2026-10-08T17:06:15Z",
+  "fetched_at": "2026-12-07T17:30:56Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/245212.json",
-  "sha256": "d2042e774bb4605e7a405d89ba518413dad978cf4e8a36ea651328bb8a529e3a",
+  "sha256": "ba8daf3dc7970f1b5eae3703d9af19c473fbe656c0715a53255928dfe12a42e1",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=245212"
  },
  "state": "Queensland"

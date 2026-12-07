@@ -54,6 +54,39 @@
    "kind": "deletion",
    "sequence": 5,
    "source_id": "ed6d055b-7ae4-f111-84e8-00224893e2bc"
+  },
+  {
+   "category": "liabilities",
+   "date_processed": null,
+   "date_submitted": "2026-12-04",
+   "details": "Mortgage on Residence - Bank of Queensland",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "deletion",
+   "sequence": 6,
+   "source_id": "9dcb02d2-7fef-f111-84e9-7c1e52628eb9"
+  },
+  {
+   "category": "accounts",
+   "date_processed": null,
+   "date_submitted": "2026-12-04",
+   "details": "Savings Account - ANZ",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 7,
+   "source_id": "93cb02d2-7fef-f111-84e9-7c1e52628eb9"
+  },
+  {
+   "category": "accounts",
+   "date_processed": null,
+   "date_submitted": "2026-12-04",
+   "details": "Off-set account - Bank of Queensland",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "deletion",
+   "sequence": 8,
+   "source_id": "a2cb02d2-7fef-f111-84e9-7c1e52628eb9"
   }
  ],
  "aph_id": "F49",
@@ -278,15 +311,15 @@
    "source_id": "70c491bf-ce7c-f011-b4cc-00224898d08b"
   }
  ],
- "last_updated": "2026-11-19",
+ "last_updated": "2026-12-07",
  "notes": [],
  "parliament": 48,
  "party": "Australian Labor Party",
  "source": {
-  "fetched_at": "2026-11-20T17:23:46Z",
+  "fetched_at": "2026-12-07T17:30:56Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/F49.json",
-  "sha256": "6c2b98db4fd8619d3299de2dfcb436d36e73d34bd82177a254d55f77ea28cda2",
+  "sha256": "a0df9469a11aab3a3dcc0651b5f7ce237b763077397e70dcfbeb5106f606ac12",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=F49"
  },
  "state": "Tasmania"

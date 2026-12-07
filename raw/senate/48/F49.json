@@ -15,6 +15,12 @@
     "createdOn": "2026-11-19T01:30:00Z",
     "details": "Credit Line - Latitude Finance",
     "id": "ed6d055b-7ae4-f111-84e8-00224893e2bc"
+   },
+   {
+    "alterationType": "Deletion",
+    "createdOn": "2026-12-04T01:00:00Z",
+    "details": "Mortgage on Residence - Bank of Queensland",
+    "id": "9dcb02d2-7fef-f111-84e9-7c1e52628eb9"
    }
   ],
   "interests": [
@@ -145,7 +151,20 @@
   ]
  },
  "savingsOrInvestmentAccounts": {
-  "alterations": [],
+  "alterations": [
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-04T00:30:00Z",
+    "details": "Savings Account - ANZ",
+    "id": "93cb02d2-7fef-f111-84e9-7c1e52628eb9"
+   },
+   {
+    "alterationType": "Deletion",
+    "createdOn": "2026-12-04T01:30:00Z",
+    "details": "Off-set account - Bank of Queensland",
+    "id": "a2cb02d2-7fef-f111-84e9-7c1e52628eb9"
+   }
+  ],
   "interests": [
    {
     "id": "79c491bf-ce7c-f011-b4cc-00224898d08b",
@@ -172,7 +191,7 @@
  "senatorInterestStatement": {
   "electorateState": "Tasmania",
   "id": "13c491bf-ce7c-f011-b4cc-00224898d08b",
-  "lastDateUpdated": "11/19/2026 12:11:17 PM",
+  "lastDateUpdated": "12/7/2026 9:46:52 AM",
   "lodgementDate": "8/19/2025 2:38:25 PM",
   "publishNotes": false,
   "senatorName": "Brown, Carol",

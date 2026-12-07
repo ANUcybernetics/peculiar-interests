@@ -120,7 +120,7 @@
  "senatorInterestStatement": {
   "electorateState": "Queensland",
   "id": "ca15dfcb-ce7c-f011-b4cc-6045bdc2966c",
-  "lastDateUpdated": "10/8/2026 1:27:12 PM",
+  "lastDateUpdated": "12/7/2026 9:49:33 AM",
   "lodgementDate": "8/19/2025 3:16:31 PM",
   "publishNotes": false,
   "senatorName": "Canavan, Matthew",
@@ -176,6 +176,18 @@
     "createdOn": "2026-08-04T22:00:00Z",
     "details": "Two tickets provided by FIFA to attend a Quarter Finals Game in Los Angeles on 10th July 2026",
     "id": "8ef5677c-8f90-f111-8076-70a8a553fe6c"
+   },
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-04T05:00:00Z",
+    "details": "The Alliance for Responsible Citizenship Ltd. provided economy class airfares from\nSydney to Tokyo on 18 November 2026 and return on 20 November 2026; two\nnights’ accommodation including meals in Tokyo on 18 and 19 November 2026; and\nground transport to and from airport, accommodation, and meetings on 18, 19 and\n20 November 2026",
+    "id": "41c723e7-c5f1-f111-84eb-7ced8da0b973"
+   },
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-04T05:30:00Z",
+    "details": "A variety of seafood and alcoholic and non-alcoholic beverages supplied for the\nNationals Seafood BBQ luncheon held at Parliament House, Canberra on 26\nNovember 2026.\nSeafood supplied by: Austral Fisheries, Geraldton Fishermen’s Cooperative (Brolos\nLobster), Koorana Crocodile Farm, Neil Green, Silver Sea Seafoods, Southern Sea\nEagles, Sydney Fish Market.\nBeverages supplied by: Retail Guild of Australia Inc",
+    "id": "5bc723e7-c5f1-f111-84eb-7ced8da0b973"
    },
    {
     "alterationType": "Addition",

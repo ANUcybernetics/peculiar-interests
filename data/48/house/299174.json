@@ -714,6 +714,28 @@
    "kind": "addition",
    "sequence": 65,
    "source_id": null
+  },
+  {
+   "category": "shareholdings",
+   "date_processed": "2026-12-07",
+   "date_submitted": "2026-12-07",
+   "details": "Gresham GT Feeder Fund",
+   "fields": {},
+   "holder": "self",
+   "kind": "deletion",
+   "sequence": 66,
+   "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-12-07",
+   "date_submitted": "2026-12-07",
+   "details": "Tickets to Sydney FC vs Melbourne Victory provided by Sydney FC",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 67,
+   "source_id": null
   }
  ],
  "aph_id": "299174",
@@ -1033,15 +1055,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-10-26",
+ "last_updated": "2026-12-07",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-10-26T17:23:12Z",
+  "fetched_at": "2026-12-07T17:31:08Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/299174.pdf",
-  "sha256": "dcd6a902236dff0d49efae2365d3a2251c2072d9011342f8627d1806aac032dd",
+  "sha256": "ee4b1445a4669377888d4a9c98a8207f45abdbaa9e530d835c07a71ff901a367",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/299174/statement/48"
  },
  "state": "NSW"
