@@ -20,6 +20,12 @@
  "liabilities": {
   "alterations": [
    {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-07T01:30:00Z",
+    "details": "Mortgage on residence - St George Bank",
+    "id": "085301f3-f7f1-f111-84e9-00224893f414"
+   },
+   {
     "alterationType": "Deletion",
     "createdOn": "2026-07-13T22:00:00Z",
     "details": "Mortgage on Residential Property\tING",
@@ -84,6 +90,12 @@
  "realEstate": {
   "alterations": [
    {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-07T01:00:00Z",
+    "details": "Location:  Hobart    Purpose:  Residential",
+    "id": "55bd4aef-f7f1-f111-84eb-7ced8dd1428e"
+   },
+   {
     "alterationType": "Deletion",
     "createdOn": "2026-01-20T06:30:00Z",
     "details": "Sydney property sold.",
@@ -103,7 +115,20 @@
   "interests": []
  },
  "savingsOrInvestmentAccounts": {
-  "alterations": [],
+  "alterations": [
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-07T02:30:00Z",
+    "details": "Mortgage Offset Savings\tSt George",
+    "id": "700a6ff8-f7f1-f111-84eb-00224893e2bc"
+   },
+   {
+    "alterationType": "Deletion",
+    "createdOn": "2026-12-07T02:00:00Z",
+    "details": "Mortgage Offset Savings\tING",
+    "id": "770a6ff8-f7f1-f111-84eb-00224893e2bc"
+   }
+  ],
   "interests": [
    {
     "id": "49976b40-f577-f011-b4cb-6045bdc29378",
@@ -125,7 +150,7 @@
  "senatorInterestStatement": {
   "electorateState": "Tasmania",
   "id": "20be703a-f577-f011-b4cb-6045bdc29378",
-  "lastDateUpdated": "9/30/2026 10:29:53 AM",
+  "lastDateUpdated": "12/8/2026 9:18:24 AM",
   "lodgementDate": "8/10/2025 2:00:00 PM",
   "publishNotes": false,
   "senatorName": "Dowling, Richard",

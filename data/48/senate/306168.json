@@ -186,6 +186,17 @@
    "kind": "deletion",
    "sequence": 17,
    "source_id": "cf895be7-99bb-f111-aaae-70a8a553fe6c"
+  },
+  {
+   "category": "real-estate",
+   "date_processed": null,
+   "date_submitted": "2026-12-07",
+   "details": "As of September 2026 I now jointly own, with family members, the residential property that was previously solely owned. It is now in the process of a knockdown rebuild. ",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 18,
+   "source_id": "bb839714-aef2-f111-84eb-7ced8da0b973"
   }
  ],
  "aph_id": "306168",
@@ -506,15 +517,15 @@
    "source_id": "df881655-bd7c-f011-b4cc-6045bdc29378"
   }
  ],
- "last_updated": "2026-09-29",
+ "last_updated": "2026-12-08",
  "notes": [],
  "parliament": 48,
  "party": "Liberal Party of Australia",
  "source": {
-  "fetched_at": "2026-09-29T18:22:56Z",
+  "fetched_at": "2026-12-08T17:27:21Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/306168.json",
-  "sha256": "fc1dc84b4c503ca4358504c5fdeb89d39c55d86c474958374d5b9b2cfd4d5265",
+  "sha256": "7a1df58a41ec6f2033713b6c8e7846f99b58a18c881395ea63c1601ee6ec2126",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=306168"
  },
  "state": "New South Wales"

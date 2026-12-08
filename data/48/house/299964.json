@@ -153,6 +153,17 @@
    "kind": "addition",
    "sequence": 14,
    "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-12-08",
+   "date_submitted": "2026-12-08",
+   "details": "Inter-Parliamentary Alliance on China - airfare (economy) and accommodation to attend annual conference, Netherlands.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 15,
+   "source_id": null
   }
  ],
  "aph_id": "299964",
@@ -340,15 +351,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-10-09",
+ "last_updated": "2026-12-08",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-10-09T17:30:22Z",
+  "fetched_at": "2026-12-08T17:28:16Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/299964.pdf",
-  "sha256": "bef3294ee82724d912c7c56f46ec9944d5086ffdb3d1b9d8896abcc963c213e4",
+  "sha256": "da84d50c9b248a3f69d78805f707d323c07f44900a1223377e0dc96b03d599ca",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/299964/statement/48"
  },
  "state": "VIC"

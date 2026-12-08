@@ -141,7 +141,14 @@
   "interests": []
  },
  "realEstate": {
-  "alterations": [],
+  "alterations": [
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-07T22:00:00Z",
+    "details": "As of September 2026 I now jointly own, with family members, the residential property that was previously solely owned. It is now in the process of a knockdown rebuild. ",
+    "id": "bb839714-aef2-f111-84eb-7ced8da0b973"
+   }
+  ],
   "interests": [
    {
     "id": "ea881655-bd7c-f011-b4cc-6045bdc29378",
@@ -211,7 +218,7 @@
  "senatorInterestStatement": {
   "electorateState": "New South Wales",
   "id": "c7881655-bd7c-f011-b4cc-6045bdc29378",
-  "lastDateUpdated": "9/29/2026 4:01:51 PM",
+  "lastDateUpdated": "12/8/2026 1:44:14 PM",
   "lodgementDate": "8/17/2025 2:00:00 PM",
   "publishNotes": false,
   "senatorName": "Kovacic, Maria",
