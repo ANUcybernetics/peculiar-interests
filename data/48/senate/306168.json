@@ -284,7 +284,7 @@
   {
    "category": "real-estate",
    "fields": {
-    "location": "Beecroft, NSW",
+    "location": "Sydney, NSW",
     "purpose": "Residence"
    },
    "holder": "unspecified",
@@ -522,10 +522,10 @@
  "parliament": 48,
  "party": "Liberal Party of Australia",
  "source": {
-  "fetched_at": "2026-12-08T17:27:21Z",
+  "fetched_at": "2026-12-09T17:21:58Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/306168.json",
-  "sha256": "7a1df58a41ec6f2033713b6c8e7846f99b58a18c881395ea63c1601ee6ec2126",
+  "sha256": "a0059d51a15cfcc67aa93ff20969cbd7e4acbad96ef307f3a1b4336ed5a2d011",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=306168"
  },
  "state": "New South Wales"

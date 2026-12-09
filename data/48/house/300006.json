@@ -87,6 +87,17 @@
    "kind": "addition",
    "sequence": 8,
    "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-12-09",
+   "date_submitted": "2026-12-08",
+   "details": "24 hour trip to Eliwana Mine Site (Pilbara) on 2-3 Dec 2026 for Fortescue's Decarbonisation Showcase.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 9,
+   "source_id": null
   }
  ],
  "aph_id": "300006",
@@ -447,15 +458,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-11-06",
+ "last_updated": "2026-12-08",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-11-06T17:19:22Z",
+  "fetched_at": "2026-12-09T17:22:11Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/300006.pdf",
-  "sha256": "8ed7c49570e33bc7cfa5bf69eefa5eff3bd9aef7edd5e3a9364a8db129e274bf",
+  "sha256": "35bd41452c5dbdfecc143314a8b8bae55e51d651ba5eff3b443a4158d09ffde6",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/300006/statement/48"
  },
  "state": "WA"
