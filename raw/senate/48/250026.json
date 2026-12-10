@@ -82,6 +82,12 @@
    },
    {
     "alterationType": "Addition",
+    "createdOn": "2026-12-07T23:00:00Z",
+    "details": "$300 Life Line Donation",
+    "id": "96827721-54f3-f111-84eb-7c1e52628eb9"
+   },
+   {
+    "alterationType": "Addition",
     "createdOn": "2026-07-12T22:00:00Z",
     "details": "Smith Family monthly donation $444 per month from 1 July 2026",
     "id": "dfb8081a-687e-f111-ab0f-7ced8da1c86f"
@@ -91,6 +97,30 @@
     "createdOn": "2026-11-09T21:00:00Z",
     "details": "2026 Deloraine Truck Show $500 sponsorship",
     "id": "3d85493e-b1dc-f111-84e8-7ced8dd14f5b"
+   },
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-07T21:00:00Z",
+    "details": "Burnie Community House Christmas Donation $1000\n",
+    "id": "3e97c01a-54f3-f111-84eb-7ced8dd14f5b"
+   },
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-07T21:30:00Z",
+    "details": "2026 Devonport Pickle Ball Sponsorship $1000\n",
+    "id": "5997c01a-54f3-f111-84eb-7ced8dd14f5b"
+   },
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-07T22:00:00Z",
+    "details": "Tasmanian Athletics 2027 $1000\n",
+    "id": "5e97c01a-54f3-f111-84eb-7ced8dd14f5b"
+   },
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-07T22:30:00Z",
+    "details": "The Don College Evening of Excellence $500",
+    "id": "6397c01a-54f3-f111-84eb-7ced8dd14f5b"
    }
   ],
   "interests": [
@@ -143,7 +173,7 @@
  "senatorInterestStatement": {
   "electorateState": "Tasmania",
   "id": "9ca588df-ce7c-f011-b4cc-7c1e522a6625",
-  "lastDateUpdated": "11/10/2026 2:00:36 PM",
+  "lastDateUpdated": "12/10/2026 9:03:48 AM",
   "lodgementDate": "8/19/2025 3:45:34 PM",
   "publishNotes": false,
   "senatorName": "Lambie, Jacqui",

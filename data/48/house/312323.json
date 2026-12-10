@@ -728,15 +728,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-11-30",
+ "last_updated": "2026-12-10",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-11-30T17:12:44Z",
+  "fetched_at": "2026-12-10T17:23:06Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/312323.pdf",
-  "sha256": "2abaa44a8c7f2d97c3144fd04aa0a57dc65de579c109072dc48c29a1dac810b3",
+  "sha256": "081a70fbb3f94899e08199a8f38dec104fb56dc2c05e32945c97f0282f64d9b2",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/312323/statement/48"
  },
  "state": "QLD"

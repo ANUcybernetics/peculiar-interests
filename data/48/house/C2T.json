@@ -54,6 +54,17 @@
    "kind": "addition",
    "sequence": 5,
    "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-10",
+   "date_submitted": "2026-12-10",
+   "details": "A box of chocolates etc from Mondelez International valued at approximately $100",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 6,
+   "source_id": null
   }
  ],
  "aph_id": "C2T",
@@ -384,15 +395,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-11-09",
+ "last_updated": "2026-12-10",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-11-09T17:23:19Z",
+  "fetched_at": "2026-12-10T17:23:06Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/C2T.pdf",
-  "sha256": "911062577df8991dc925d47a46abd318b9bf0e13d04dccaf4d1f3ff67ecbaa9f",
+  "sha256": "ce982d2b00ea420594e4ad30e3ba404b30a3ce214ab4927eb6e967f7eb020831",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/C2T/statement/48"
  },
  "state": "TAS"

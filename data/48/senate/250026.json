@@ -153,6 +153,61 @@
    "kind": "addition",
    "sequence": 14,
    "source_id": "3d85493e-b1dc-f111-84e8-7ced8dd14f5b"
+  },
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-07",
+   "details": "Burnie Community House Christmas Donation $1000\n",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 15,
+   "source_id": "3e97c01a-54f3-f111-84eb-7ced8dd14f5b"
+  },
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-07",
+   "details": "2026 Devonport Pickle Ball Sponsorship $1000\n",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 16,
+   "source_id": "5997c01a-54f3-f111-84eb-7ced8dd14f5b"
+  },
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-07",
+   "details": "Tasmanian Athletics 2027 $1000\n",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 17,
+   "source_id": "5e97c01a-54f3-f111-84eb-7ced8dd14f5b"
+  },
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-07",
+   "details": "The Don College Evening of Excellence $500",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 18,
+   "source_id": "6397c01a-54f3-f111-84eb-7ced8dd14f5b"
+  },
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-07",
+   "details": "$300 Life Line Donation",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 19,
+   "source_id": "96827721-54f3-f111-84eb-7c1e52628eb9"
   }
  ],
  "aph_id": "250026",
@@ -213,15 +268,15 @@
    "source_id": "a3a588df-ce7c-f011-b4cc-7c1e522a6625"
   }
  ],
- "last_updated": "2026-11-10",
+ "last_updated": "2026-12-10",
  "notes": [],
  "parliament": 48,
  "party": "Jacqui Lambie Network",
  "source": {
-  "fetched_at": "2026-11-10T17:07:04Z",
+  "fetched_at": "2026-12-10T17:22:54Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/250026.json",
-  "sha256": "40a7662d130c73983435686e39bb4c23d8eabcddcbd6b4d059e67e54d452990d",
+  "sha256": "d599d5a51733b6b1ac72cf4eb17cd9a8aebf77f9c5bad2b4f91ead7e835b12a2",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=250026"
  },
  "state": "Tasmania"

@@ -21,6 +21,17 @@
    "kind": "addition",
    "sequence": 2,
    "source_id": "994dc086-0bd7-f111-a05b-7ced8dd14f5b"
+  },
+  {
+   "category": "gifts",
+   "date_processed": null,
+   "date_submitted": "2026-12-08",
+   "details": "Locally made ring given by Member of Alinytjara Wiluṟara Landscape Board in a personal capacity.",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 3,
+   "source_id": "482a334a-1cf4-f111-84eb-7ced8dd14f5b"
   }
  ],
  "aph_id": "122087",
@@ -210,15 +221,15 @@
    "source_id": "4c64919c-947d-f011-b4cc-6045bdc2966c"
   }
  ],
- "last_updated": "2026-10-30",
+ "last_updated": "2026-12-10",
  "notes": [],
  "parliament": 48,
  "party": "Australian Labor Party",
  "source": {
-  "fetched_at": "2026-11-03T17:19:25Z",
+  "fetched_at": "2026-12-10T17:22:54Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/122087.json",
-  "sha256": "6b248662028b24076441ed7baed869f6ba3a89292b3426202a8d23a05281e2ca",
+  "sha256": "28fda4c4c4864dd8c1347ed31fe725fe9d3305c331b269e7e11db5aad78f9ae9",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=122087"
  },
  "state": "Northern Territory"

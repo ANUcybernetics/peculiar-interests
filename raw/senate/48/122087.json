@@ -1,7 +1,14 @@
 {
  "errors": null,
  "gifts": {
-  "alterations": [],
+  "alterations": [
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-08T21:00:00Z",
+    "details": "Locally made ring given by Member of Alinytjara Wiluṟara Landscape Board in a personal capacity.",
+    "id": "482a334a-1cf4-f111-84eb-7ced8dd14f5b"
+   }
+  ],
   "interests": [
    {
     "detailOfGifts": "McKinnon Institute Leadership course at Adelaide Hills (previously declared)",
@@ -145,7 +152,7 @@
  "senatorInterestStatement": {
   "electorateState": "Northern Territory",
   "id": "3d64919c-947d-f011-b4cc-6045bdc2966c",
-  "lastDateUpdated": "10/30/2026 9:59:20 AM",
+  "lastDateUpdated": "12/10/2026 9:04:01 AM",
   "lodgementDate": "8/18/2025 2:00:00 PM",
   "publishNotes": false,
   "senatorName": "McCarthy, Malarndirri",
