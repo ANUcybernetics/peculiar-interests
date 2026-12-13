@@ -20,8 +20,7 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  pages: read
 
 concurrency:
   group: pages
@@ -68,15 +67,13 @@ jobs:
         uses: actions/cache@v6.1.0
         with:
           path: ${{ env.STORE_PATH }}
-          key: ${{ runner.os }}-pnpm-store-${{ hashFiles('**/pnpm-lock.yaml') }}
-          restore-keys: |
-            ${{ runner.os }}-pnpm-store-
+          key: ${{ runner.os }}-pnpm-v2-${{ hashFiles('site/pnpm-lock.yaml', 'mise.lock') }}
 
       - name: Cache Astro build artefacts
         uses: actions/cache@v6.1.0
         with:
           path: site/node_modules/.astro
-          key: ${{ runner.os }}-astro-${{ github.sha }}
+          key: ${{ runner.os }}-astro-${{ hashFiles('site/pnpm-lock.yaml', 'site/astro.config.ts') }}
           restore-keys: |
             ${{ runner.os }}-astro-
 
@@ -87,16 +84,16 @@ jobs:
         run: pnpm install --frozen-lockfile
         working-directory: site
 
+      - name: Format check
+        run: pnpm run format:check
+        working-directory: site
+
       - name: Lint
         run: pnpm run lint
         working-directory: site
 
       - name: Lint CSS
         run: pnpm run lint:css
-        working-directory: site
-
-      - name: Format check
-        run: pnpm run format:check
         working-directory: site
 
       - name: Typecheck
@@ -118,6 +115,9 @@ jobs:
           include-hidden-files: true # keep .nojekyll
 
   deploy:
+    permissions:
+      pages: write
+      id-token: write
     needs: build
     runs-on: ubuntu-latest
     environment:
