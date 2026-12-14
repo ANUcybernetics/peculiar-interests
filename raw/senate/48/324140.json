@@ -32,6 +32,12 @@
   "alterations": [
    {
     "alterationType": "Addition",
+    "createdOn": "2026-12-13T21:00:00Z",
+    "details": "Federal Patron, Young Liberal Movement of Australia (Tasmanian Division)",
+    "id": "10548a60-73f7-f111-a2d0-7ced8da0b973"
+   },
+   {
+    "alterationType": "Addition",
     "createdOn": "2026-12-01T02:30:00Z",
     "details": "Donor, ‘Companion’, Gatenby Investment Fund",
     "id": "9ba3b555-d2ed-f111-84e7-7ced8dd1428e"
@@ -255,7 +261,7 @@
  "senatorInterestStatement": {
   "electorateState": "Tasmania",
   "id": "2f6acdab-47ed-f111-84e7-7ced8dd1428e",
-  "lastDateUpdated": "12/2/2026 11:29:48 AM",
+  "lastDateUpdated": "12/14/2026 3:20:58 PM",
   "lodgementDate": "9/12/2026 12:00:00 AM",
   "publishNotes": false,
   "senatorName": "Gatenby, Chris",

@@ -54,6 +54,61 @@
    "kind": "deletion",
    "sequence": 5,
    "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-14",
+   "date_submitted": "2026-12-11",
+   "details": "Subscription to Aegis from December 2026.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 6,
+   "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-14",
+   "date_submitted": "2026-12-11",
+   "details": "• Product Name: Aegis",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 7,
+   "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-14",
+   "date_submitted": "2026-12-11",
+   "details": "• Company: Argus Digital (Owner Karim Rida)",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 8,
+   "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-14",
+   "date_submitted": "2026-12-11",
+   "details": "• Functionality: A social media management and protection platform, incorporating automated content moderation, community and sentiment analysis, threat detection and evidence preservation and export, for Facebook and Instagram.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 9,
+   "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-14",
+   "date_submitted": "2026-12-11",
+   "details": "• Value: The standard commercial cost of the service GST inclusive is $1,188 for a yearly subscription.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 10,
+   "source_id": null
   }
  ],
  "aph_id": "13050",
@@ -169,15 +224,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-09-09",
+ "last_updated": "2026-12-11",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-09-09T18:05:26Z",
+  "fetched_at": "2026-12-14T17:14:53Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/13050.pdf",
-  "sha256": "a9f23ce720cc25c84cfd6fa8f3f4fcfcd1f8d6535e2eb7389946e44b687bb3d9",
+  "sha256": "635b3ae878410f3194c65f08f4e8ce2f57f0e9d713f660caab464a7f9416f5c9",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/13050/statement/48"
  },
  "state": "WA"

@@ -296,6 +296,17 @@
    "kind": "addition",
    "sequence": 27,
    "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-12-14",
+   "date_submitted": "2026-12-14",
+   "details": "2 Tickets to the official function of Australia (Matildas) V Colombia soccer match, GMHBA Stadium, Geelong, Wednesday 2nd December 2026. Tickets provided by Football Australia.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 28,
+   "source_id": null
   }
  ],
  "aph_id": "HWQ",
@@ -310,7 +321,7 @@
  },
  "family_name": "Marles",
  "given_names": "Richard",
- "honorific": null,
+ "honorific": "Hon",
  "interests": [
   {
    "category": "shareholdings",
@@ -1128,16 +1139,16 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-10-06",
+ "last_updated": "2026-12-14",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-10-06T17:23:57Z",
+  "fetched_at": "2026-12-14T17:14:53Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/HWQ.pdf",
-  "sha256": "00949189ceb98b37783f0ed4ae794e347cce4d8a600a7452b23025126872150e",
+  "sha256": "662482f9a56e993e07b7b328d6737a13b2d3f5228be0080f95ac945d3a636327",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/HWQ/statement/48"
  },
- "state": null
+ "state": "VIC"
 }

@@ -43,6 +43,17 @@
    "kind": "deletion",
    "sequence": 4,
    "source_id": "aaa3b555-d2ed-f111-84e7-7ced8dd1428e"
+  },
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-13",
+   "details": "Federal Patron, Young Liberal Movement of Australia (Tasmanian Division)",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 5,
+   "source_id": "10548a60-73f7-f111-a2d0-7ced8da0b973"
   }
  ],
  "aph_id": "324140",
@@ -425,15 +436,15 @@
    "source_id": "616acdab-47ed-f111-84e7-7ced8dd1428e"
   }
  ],
- "last_updated": "2026-12-02",
+ "last_updated": "2026-12-14",
  "notes": [],
  "parliament": 48,
  "party": "Liberal Party of Australia",
  "source": {
-  "fetched_at": "2026-12-02T17:29:27Z",
+  "fetched_at": "2026-12-14T17:14:38Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/324140.json",
-  "sha256": "9e717c30ee97e4ae16faf5f8616f3b9bd4b9e5306ed8ea8c19f24eac5247aefc",
+  "sha256": "010d25a68e98feee5386ffd0afcfeb6a80a1d7e46432136b9311494af859dfd0",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=324140"
  },
  "state": "Tasmania"
