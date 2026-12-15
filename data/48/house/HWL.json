@@ -1484,6 +1484,39 @@
    "kind": "addition",
    "sequence": 135,
    "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-15",
+   "date_submitted": "2026-12-15",
+   "details": "Pot plant and Children's Bible from Regents Park Christian School - received on 3 December 2026 - valued at $40",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 136,
+   "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-15",
+   "date_submitted": "2026-12-15",
+   "details": "Children's book from the Rail, Train and Bus Union - received on 7 December 2026 - valued at $20",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 137,
+   "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-15",
+   "date_submitted": "2026-12-15",
+   "details": "Book from Rotary Club of Sydney - received on 3 December 2026 - valued at $25",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 138,
+   "source_id": null
   }
  ],
  "aph_id": "HWL",
@@ -1807,15 +1840,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-12-01",
+ "last_updated": "2026-12-15",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-12-01T17:24:00Z",
+  "fetched_at": "2026-12-15T17:02:59Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/HWL.pdf",
-  "sha256": "ada37c53cfe4e4118e27c20156246968d818d7ae7cf3c6a96b6f2bc7d393b8ae",
+  "sha256": "79ae88b15ab176fac720d89f9992e31cd860ccaf59255cbed565ad2279708ddc",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/HWL/statement/48"
  },
  "state": "NSW"
