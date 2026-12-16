@@ -23,7 +23,7 @@
    {
     "creditor": "Commonwealth Bank (joint with spouse)",
     "id": "ecb4abd7-ce7c-f011-b4cb-000d3ad253b4",
-    "natureOfLiability": "Mortgage on investment property, Beaconsfield"
+    "natureOfLiability": "Mortgage on investment property, Sydney"
    },
    {
     "creditor": "Commonwealth Bank (joint with spouse)",
@@ -148,7 +148,7 @@
  "senatorInterestStatement": {
   "electorateState": "New South Wales",
   "id": "e2b4abd7-ce7c-f011-b4cb-000d3ad253b4",
-  "lastDateUpdated": "8/19/2025 3:45:18 PM",
+  "lastDateUpdated": "8/19/2025 9:49:45 AM",
   "lodgementDate": "8/19/2025 3:05:12 PM",
   "publishNotes": false,
   "senatorName": "Faruqi, Mehreen",

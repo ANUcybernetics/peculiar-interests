@@ -45,7 +45,7 @@
    "category": "liabilities",
    "fields": {
     "creditor": "Commonwealth Bank (joint with spouse)",
-    "nature": "Mortgage on investment property, Beaconsfield"
+    "nature": "Mortgage on investment property, Sydney"
    },
    "holder": "unspecified",
    "source_id": "ecb4abd7-ce7c-f011-b4cb-000d3ad253b4"
@@ -196,10 +196,10 @@
  "parliament": 48,
  "party": "Australian Greens",
  "source": {
-  "fetched_at": "2026-11-30T17:12:27Z",
+  "fetched_at": "2026-12-16T17:16:00Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/250362.json",
-  "sha256": "f4c6e842e8b0d9f02527f45e7dae8a6e81ae8cca21fbf876d940cc1810290645",
+  "sha256": "702de3e5cdd2bc490c56b8b9eb559138c87b358ab67288620c1c4a7a432d7b68",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=250362"
  },
  "state": "New South Wales"
