@@ -131,6 +131,17 @@
    "kind": "addition",
    "sequence": 12,
    "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-12-17",
+   "date_submitted": "2026-12-16",
+   "details": "Invited and attended Day 2 of the Perth Test as a guest of Cricket Australia - Saturday 10 December 2026 at Perth Stadium",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 13,
+   "source_id": null
   }
  ],
  "aph_id": "291406",
@@ -712,15 +723,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-10-08",
+ "last_updated": "2026-12-16",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-10-09T17:30:22Z",
+  "fetched_at": "2026-12-17T17:13:08Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/291406.pdf",
-  "sha256": "49251f2c1551d49a2e086f324b4a758a18c02ccb30eaff1c36cbbce0ac581b7d",
+  "sha256": "08b1f9a68c10888a23593dd14d992140a0ab72504cee1fcddf9a64bc09560832",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/291406/statement/48"
  },
  "state": "WA"

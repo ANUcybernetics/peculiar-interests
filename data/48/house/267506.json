@@ -120,6 +120,39 @@
    "kind": "addition",
    "sequence": 11,
    "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-17",
+   "date_submitted": "2026-12-17",
+   "details": "Complimentary tickets to AFL Sydney Swans Game courtesy of Superhero",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 12,
+   "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-17",
+   "date_submitted": "2026-12-17",
+   "details": "Complimentary concert tickets courtesy of Afterpay Arena",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 13,
+   "source_id": null
+  },
+  {
+   "category": "memberships",
+   "date_processed": "2026-12-17",
+   "date_submitted": "2026-12-17",
+   "details": "Patron of Port Hacking Little Athletics Club",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 14,
+   "source_id": null
   }
  ],
  "aph_id": "267506",
@@ -465,15 +498,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-07-29",
+ "last_updated": "2026-12-17",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-09-07T08:23:41Z",
+  "fetched_at": "2026-12-17T17:13:08Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/267506.pdf",
-  "sha256": "7cf744e6c882fcfcefc4ea00926f80c833a658806738000bb03b0c8baca20214",
+  "sha256": "d714f131739b274283074cf42cc9093c9c7195e1c0892428d6b17fe4394d50c7",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/267506/statement/48"
  },
  "state": "NSW"

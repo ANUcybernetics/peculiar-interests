@@ -54,6 +54,28 @@
    "kind": "addition",
    "sequence": 5,
    "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-12-17",
+   "date_submitted": "2026-12-17",
+   "details": "India 29 November – 5 December. The India trip (Nov/Dec 2026) was sponsored by the Australian Tibet Council – included airfares, accommodation, meals and ground transport.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 6,
+   "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-12-17",
+   "date_submitted": "2026-12-17",
+   "details": "The Israel Trip 5-9 December was sponsored by the Australian Israel Allies Caucus – included airfares; and Also sponsored by the Israel Allies Foundation (International) for accommodation, meals and ground transport.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 7,
+   "source_id": null
   }
  ],
  "aph_id": "265967",
@@ -606,15 +628,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-07-16",
+ "last_updated": "2026-12-17",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-09-07T08:23:41Z",
+  "fetched_at": "2026-12-17T17:13:08Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/265967.pdf",
-  "sha256": "f49824838629ec013351069df756c4986ba77a489815344478bd108b459dbed3",
+  "sha256": "38c59a7fabfea0f968648413fc0239de758953382a433d95d0cc50031d56f6df",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/265967/statement/48"
  },
  "state": "QLD"
