@@ -342,10 +342,10 @@
    "electorate": "Blaxland",
    "family_name": "Clare",
    "given_names": "Jason",
-   "honorific": "Hon",
+   "honorific": null,
    "kind": "api",
-   "last_updated": "2026-12-15",
-   "state": "NSW",
+   "last_updated": "2026-12-18",
+   "state": null,
    "url": "https://interests-register-api-public.aph.gov.au/api/members/HWL/statement/48"
   },
   {
@@ -476,7 +476,7 @@
    "given_names": "Milton",
    "honorific": "Hon",
    "kind": "api",
-   "last_updated": "2026-05-19",
+   "last_updated": "2026-12-18",
    "state": "QLD",
    "url": "https://interests-register-api-public.aph.gov.au/api/members/53517/statement/48"
   },
@@ -644,9 +644,9 @@
    "given_names": "Luke",
    "honorific": "Mr",
    "kind": "static",
-   "last_updated": "2026-08-06",
+   "last_updated": "2026-12-17",
    "state": "NT",
-   "url": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/GJ/Gosling_48P.pdf?rev=ddfb21f111ee479e8a5c4a7dd6626524&hash=2390DE68517173F8F93C6FF96C395BAF"
+   "url": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/GJ/Gosling_48P.pdf"
   },
   {
    "aph_id": "315154",
@@ -1845,7 +1845,7 @@
   "23497": "2026-09-15T18:23:04+00:00",
   "240756": "2026-09-07T08:23:41+00:00",
   "243609": "2026-09-08T18:12:19+00:00",
-  "245392": "2026-09-07T08:23:41+00:00",
+  "245392": "2026-12-18T17:06:56+00:00",
   "248181": "2026-09-07T08:23:41+00:00",
   "248353": "2026-09-07T08:23:41+00:00",
   "248895": "2026-09-09T18:05:26+00:00",
@@ -1933,7 +1933,7 @@
   "316660": "2026-09-07T08:23:41+00:00",
   "316915": "2026-09-07T08:23:41+00:00",
   "37998": "2026-11-10T17:07:14+00:00",
-  "53517": "2026-09-07T08:23:41+00:00",
+  "53517": "2026-12-18T17:06:56+00:00",
   "62329": "2026-12-14T17:14:53+00:00",
   "74519": "2026-12-04T17:20:27+00:00",
   "83M": "2026-11-30T17:12:44+00:00",
@@ -1953,7 +1953,7 @@
   "HWB": "2026-09-07T08:23:41+00:00",
   "HWG": "2026-09-07T08:23:41+00:00",
   "HWK": "2026-11-30T17:12:44+00:00",
-  "HWL": "2026-12-15T17:02:59+00:00",
+  "HWL": "2026-12-18T17:06:56+00:00",
   "HWM": "2026-09-07T08:23:41+00:00",
   "HWO": "2026-09-07T08:23:41+00:00",
   "HWQ": "2026-12-14T17:14:53+00:00",

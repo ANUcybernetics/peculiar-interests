@@ -1517,6 +1517,28 @@
    "kind": "addition",
    "sequence": 138,
    "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-18",
+   "date_submitted": "2026-12-18",
+   "details": "Chocolates from the Bangladesh High Commission - received on 17 December 2026 - valued at $30",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 139,
+   "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-18",
+   "date_submitted": "2026-12-18",
+   "details": "Christmas ornament from US Ambassador to Australia - received on 17 December 2026 - valued at $40",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 140,
+   "source_id": null
   }
  ],
  "aph_id": "HWL",
@@ -1538,7 +1560,7 @@
  },
  "family_name": "Clare",
  "given_names": "Jason",
- "honorific": "Hon",
+ "honorific": null,
  "interests": [
   {
    "category": "shareholdings",
@@ -1840,16 +1862,16 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-12-15",
+ "last_updated": "2026-12-18",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-12-15T17:02:59Z",
+  "fetched_at": "2026-12-18T17:06:56Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/HWL.pdf",
-  "sha256": "79ae88b15ab176fac720d89f9992e31cd860ccaf59255cbed565ad2279708ddc",
+  "sha256": "b53453a3d755f1d3d4048396d158e9808394aef075a98368555194edf4f835d5",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/HWL/statement/48"
  },
- "state": "NSW"
+ "state": null
 }

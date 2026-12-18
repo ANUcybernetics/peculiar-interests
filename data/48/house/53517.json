@@ -21,6 +21,17 @@
    "kind": "addition",
    "sequence": 2,
    "source_id": null
+  },
+  {
+   "category": "other-interests",
+   "date_processed": "2026-12-18",
+   "date_submitted": "2026-12-18",
+   "details": "Elected President of the Inter- Parliamentary Union (IPU) for a three-year term. Expenses for travel relating to duties as President are the responsibility of the IPU.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 3,
+   "source_id": null
   }
  ],
  "aph_id": "53517",
@@ -176,15 +187,15 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-05-19",
+ "last_updated": "2026-12-18",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-09-07T08:23:41Z",
+  "fetched_at": "2026-12-18T17:06:56Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/53517.pdf",
-  "sha256": "7406e9bf4303b730b0180c0538b33e59d40fda8ceef577e485f5742a5d97e461",
+  "sha256": "34ddc76bc8d1ecadaef095edf7300592b41cd60c26b529fa533780eeaed3b8f9",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/53517/statement/48"
  },
  "state": "QLD"

@@ -76,6 +76,39 @@
    "kind": "addition",
    "sequence": 7,
    "source_id": "241fa9c8-1592-f111-8076-6045bdc2f293"
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": null,
+   "date_submitted": "2026-12-18",
+   "details": "Tickets and Hospitality to the 2026 Men’s Australian Open, guest of PGA of Australia & Golf Australia",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 8,
+   "source_id": "2bccec3a-99fa-f111-a2ce-00224893e2bc"
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": null,
+   "date_submitted": "2026-12-18",
+   "details": "Tickets and Hospitality to the 2026 capital.com Men's Australian Open Pro-Am, guest of PGA of Australia & Golf Australia",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 9,
+   "source_id": "32ccec3a-99fa-f111-a2ce-00224893e2bc"
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": null,
+   "date_submitted": "2026-12-18",
+   "details": "Tickets to the Crew Screening of The Hunger Games Sunrise on the Reaping, guest of Framestore ",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 10,
+   "source_id": "37ccec3a-99fa-f111-a2ce-00224893e2bc"
   }
  ],
  "aph_id": "299352",
@@ -252,15 +285,15 @@
    "source_id": "7b2e8000-cf7c-f011-b4cc-7c1e5262c1f2"
   }
  ],
- "last_updated": "2026-08-06",
+ "last_updated": "2026-12-18",
  "notes": [],
  "parliament": 48,
  "party": "Australian Labor Party",
  "source": {
-  "fetched_at": "2026-09-07T08:12:21Z",
+  "fetched_at": "2026-12-18T17:06:07Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/299352.json",
-  "sha256": "1927a81c9a2fe9c53b1b3925b11b66fd42eb727d1a92c85da7e95cf38309a959",
+  "sha256": "1978ddf329ec654a8410ef9f073aece9bf66e7fd287c620ef9098b67bf3874ff",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=299352"
  },
  "state": "Victoria"

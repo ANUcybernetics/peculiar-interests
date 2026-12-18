@@ -79,6 +79,18 @@
     "createdOn": "2026-11-15T21:00:00Z",
     "details": "Donation to Menslink Great Walk 2026",
     "id": "ea58f5bf-16e2-f111-84e8-7ced8dd1428e"
+   },
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-18T01:00:00Z",
+    "details": "Donation to HelpingACT",
+    "id": "a138d345-7bfa-f111-a2d0-7ced8dd1428e"
+   },
+   {
+    "alterationType": "Addition",
+    "createdOn": "2026-12-18T00:00:00Z",
+    "details": "Donation to Go Fund Me - Help Us Give Luke More Time - Dad, Veteran and Animal Rescuer",
+    "id": "e500d34b-7bfa-f111-a2d0-7ced8dd1428e"
    }
   ],
   "interests": [
@@ -166,7 +178,7 @@
  "senatorInterestStatement": {
   "electorateState": "Australian Capital Territory",
   "id": "068df48b-7f76-f011-b4cb-6045bdc323b4",
-  "lastDateUpdated": "11/16/2026 3:45:35 PM",
+  "lastDateUpdated": "12/18/2026 3:10:48 PM",
   "lodgementDate": "8/11/2025 12:49:47 PM",
   "publishNotes": false,
   "senatorName": "Gallagher, Katy",

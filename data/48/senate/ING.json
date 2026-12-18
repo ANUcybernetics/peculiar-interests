@@ -142,6 +142,28 @@
    "kind": "addition",
    "sequence": 13,
    "source_id": "ea58f5bf-16e2-f111-84e8-7ced8dd1428e"
+  },
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-18",
+   "details": "Donation to HelpingACT",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 14,
+   "source_id": "a138d345-7bfa-f111-a2d0-7ced8dd1428e"
+  },
+  {
+   "category": "memberships",
+   "date_processed": null,
+   "date_submitted": "2026-12-18",
+   "details": "Donation to Go Fund Me - Help Us Give Luke More Time - Dad, Veteran and Animal Rescuer",
+   "fields": {},
+   "holder": "unspecified",
+   "kind": "addition",
+   "sequence": 15,
+   "source_id": "e500d34b-7bfa-f111-a2d0-7ced8dd1428e"
   }
  ],
  "aph_id": "ING",
@@ -268,15 +290,15 @@
    "source_id": "4eeeec91-7f76-f011-b4cb-6045bdc323b4"
   }
  ],
- "last_updated": "2026-11-16",
+ "last_updated": "2026-12-18",
  "notes": [],
  "parliament": 48,
  "party": "Australian Labor Party",
  "source": {
-  "fetched_at": "2026-11-17T17:15:37Z",
+  "fetched_at": "2026-12-18T17:06:07Z",
   "kind": "senate-api",
   "raw_path": "raw/senate/48/ING.json",
-  "sha256": "5f232245631b391bdbe6dfccffab323cee6760fc2c86cc4837885413a9d9795f",
+  "sha256": "01c9e130dff784160a96bbc721f6aa1b56b57387d58e6efc70900cdcc0b9d714",
   "url": "https://pbs-apim-aqcdgxhvaug7f8em.z01.azurefd.net/api/getSenatorStatement?cdapid=ING"
  },
  "state": "Australian Capital Territory"
