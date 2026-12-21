@@ -905,18 +905,18 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-09-19",
+ "last_updated": "2026-12-18",
  "notes": [
   "Transcribed from 17 page images: pages 1-5 the lodged statement, page 6 an alteration notification bound with it, pages 7-17 further alteration notifications (page 11 blank)."
  ],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-11-16T17:24:27Z",
+  "fetched_at": "2026-12-21T17:12:21Z",
   "kind": "house-static-pdf",
   "raw_path": "raw/house/48/R36.pdf",
-  "sha256": "22631f38000718709db4f1d9bc87d8752832aace04cb5ed36ba7a9f95c95b93a",
-  "url": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/AB/Albanese_48P.pdf?rev=f95620e9c92f43628f0c1567e447af8a"
+  "sha256": "51df1ee2c7b5f1e7b08d86f91c2712cd80c0e4e307fa1e88bf6d4506544f4b4d",
+  "url": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/AB/Albanese_48P.pdf?rev=99cb9076462b4558a13de21108303337"
  },
  "state": "NSW"
 }
