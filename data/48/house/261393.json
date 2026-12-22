@@ -87,6 +87,94 @@
    "kind": "deletion",
    "sequence": 8,
    "source_id": null
+  },
+  {
+   "category": "accounts",
+   "date_processed": "2026-12-22",
+   "date_submitted": "2026-12-21",
+   "details": "Two Westpac savings accounts",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 9,
+   "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-22",
+   "date_submitted": "2026-12-21",
+   "details": "Christmas gift pack from Southern Cross Austereo",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 10,
+   "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-22",
+   "date_submitted": "2026-12-21",
+   "details": "Christmas wine gift from Molong Express",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 11,
+   "source_id": null
+  },
+  {
+   "category": "real-estate",
+   "date_processed": "2026-12-22",
+   "date_submitted": "2026-12-21",
+   "details": "Pudding from CropLife",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 12,
+   "source_id": null
+  },
+  {
+   "category": "liabilities",
+   "date_processed": "2026-12-22",
+   "date_submitted": "2026-12-21",
+   "details": "Shoalhaven LGA NSW, investment/holiday",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 13,
+   "source_id": null
+  },
+  {
+   "category": "liabilities",
+   "date_processed": "2026-12-22",
+   "date_submitted": "2026-12-21",
+   "details": "Mortgage to Commonwealth Bank",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 14,
+   "source_id": null
+  },
+  {
+   "category": "real-estate",
+   "date_processed": "2026-12-22",
+   "date_submitted": "2026-12-21",
+   "details": "Shoalhaven LGA NSW, investment/holiday",
+   "fields": {},
+   "holder": "spouse",
+   "kind": "addition",
+   "sequence": 15,
+   "source_id": null
+  },
+  {
+   "category": "liabilities",
+   "date_processed": "2026-12-22",
+   "date_submitted": "2026-12-21",
+   "details": "Mortgage to Commonwealth Bank",
+   "fields": {},
+   "holder": "spouse",
+   "kind": "addition",
+   "sequence": 16,
+   "source_id": null
   }
  ],
  "aph_id": "261393",
@@ -104,7 +192,7 @@
  },
  "family_name": "Gee",
  "given_names": "Andrew",
- "honorific": "Hon",
+ "honorific": null,
  "interests": [
   {
    "category": "shareholdings",
@@ -497,16 +585,16 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-09-19",
+ "last_updated": "2026-12-21",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-09-21T18:13:07Z",
+  "fetched_at": "2026-12-22T17:15:28Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/261393.pdf",
-  "sha256": "8fc221f935ba076df422230675372c978ea52cc347646d5e70665ee015ac889a",
+  "sha256": "fa4a88047db922a61795a6b1765c2baafc0ab30588ef86a33197058bbbe5e01a",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/261393/statement/48"
  },
- "state": "NSW"
+ "state": null
 }

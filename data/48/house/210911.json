@@ -131,6 +131,28 @@
    "kind": "addition",
    "sequence": 12,
    "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-12-22",
+   "date_submitted": "2026-12-22",
+   "details": "01/12/2026 - Business Class travel to Washington via Tokyo to attend the IDU Forum in Washington DC and 3 nights accommodation.",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 13,
+   "source_id": null
+  },
+  {
+   "category": "travel-hospitality",
+   "date_processed": "2026-12-22",
+   "date_submitted": "2026-12-22",
+   "details": "Provider of travel and accommodation the IDU (The Global Alliance of the Centre Right).",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 14,
+   "source_id": null
   }
  ],
  "aph_id": "210911",
@@ -145,7 +167,7 @@
  },
  "family_name": "Tehan",
  "given_names": "Daniel",
- "honorific": "Hon",
+ "honorific": null,
  "interests": [
   {
    "category": "shareholdings",
@@ -331,16 +353,16 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-11-30",
+ "last_updated": "2026-12-22",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-11-30T17:12:44Z",
+  "fetched_at": "2026-12-22T17:15:28Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/210911.pdf",
-  "sha256": "a0800ad44764431a8736456a7fb36ebf3e62ffa0dfb1f5d1a7aac8e5fc0115ac",
+  "sha256": "42a287a16792e05d1c344f86c3b18b5121406005735326600e8dd20b98a87849",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/210911/statement/48"
  },
- "state": "VIC"
+ "state": null
 }

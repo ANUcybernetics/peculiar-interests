@@ -54,6 +54,17 @@
    "kind": "addition",
    "sequence": 5,
    "source_id": null
+  },
+  {
+   "category": "gifts",
+   "date_processed": "2026-12-22",
+   "date_submitted": "2026-12-22",
+   "details": "2x GA tickets from the South Australian State Government to The BP Adelaide Grand Final on 27 and 28 November 2026",
+   "fields": {},
+   "holder": "self",
+   "kind": "addition",
+   "sequence": 6,
+   "source_id": null
   }
  ],
  "aph_id": "HWA",
@@ -68,7 +79,7 @@
  },
  "family_name": "Rishworth",
  "given_names": "Amanda",
- "honorific": "Hon",
+ "honorific": null,
  "interests": [
   {
    "category": "shareholdings",
@@ -653,16 +664,16 @@
    "source_id": null
   }
  ],
- "last_updated": "2026-11-16",
+ "last_updated": "2026-12-22",
  "notes": [],
  "parliament": 48,
  "party": null,
  "source": {
-  "fetched_at": "2026-11-16T17:24:27Z",
+  "fetched_at": "2026-12-22T17:15:28Z",
   "kind": "house-api-pdf",
   "raw_path": "raw/house/48/HWA.pdf",
-  "sha256": "8ac58b7c30b766b445596914905aaf612aeedac205dca3490d194e335868fcec",
+  "sha256": "a8b9bf5c01827aecc471dc02ea17f21159b52fc5d57de840cc9c34cd6d3a0e20",
   "url": "https://interests-register-api-public.aph.gov.au/api/members/HWA/statement/48"
  },
- "state": "SA"
+ "state": null
 }
