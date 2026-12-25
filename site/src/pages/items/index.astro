@@ -54,15 +54,17 @@ const declaring = Object.fromEntries(
         </tr>
       </thead>
       <tbody>
-        {CATEGORIES.map((c) => <tr>
-          <td class="rubric">
-            <a href={categoryPath(c)}> {CATEGORY_INFO[c].item}. {CATEGORY_INFO[c].short} </a>
-          </td>
-          <td class="muted">{CATEGORY_INFO[c].label}</td>
-          <td class="num">{declaring[c]}</td>
-          <td class="num">{counts[c] ?? 0}</td>
-          <td class="num">{changeCounts[c]}</td>
-        </tr>)}
+        {CATEGORIES.map((c) => (
+          <tr>
+            <td class="rubric">
+              <a href={categoryPath(c)}> {CATEGORY_INFO[c].item}. {CATEGORY_INFO[c].short} </a>
+            </td>
+            <td class="muted">{CATEGORY_INFO[c].label}</td>
+            <td class="num">{declaring[c]}</td>
+            <td class="num">{counts[c] ?? 0}</td>
+            <td class="num">{changeCounts[c]}</td>
+          </tr>
+        ))}
       </tbody>
     </table>
   </div>

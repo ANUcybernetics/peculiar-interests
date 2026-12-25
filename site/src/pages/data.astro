@@ -57,14 +57,16 @@ const endpoints = [
         </tr>
       </thead>
       <tbody>
-        {endpoints.map(([file, what]) => <tr>
-          <td>
-            <code>
-              {file.includes("{") ? file : <a href={withBase(`/api/v1/${file}`)}>{file}</a>}
-            </code>
-          </td>
-          <td>{what}</td>
-        </tr>)}
+        {endpoints.map(([file, what]) => (
+          <tr>
+            <td>
+              <code>
+                {file.includes("{") ? file : <a href={withBase(`/api/v1/${file}`)}>{file}</a>}
+              </code>
+            </td>
+            <td>{what}</td>
+          </tr>
+        ))}
       </tbody>
     </table>
   </div>
@@ -80,18 +82,19 @@ const endpoints = [
       For House statements, <code>holder</code> identifies interests belonging to the member, their
       spouse or partner, or dependent children. Senate statements contain only the senator's
       published interests, with <code>holder</code> set to <code>unspecified</code>. The
-      <code>extraction.method</code> field records how we read the statement: <code>senate-api</code
-      >, <code>pdf-text</code>, <code>ocr</code> (unreviewed), <code>manual</code> (reviewed) or
-      <code>pending</code>.
+      <code>extraction.method</code> field records how we read the statement:
+      <code>senate-api</code>, <code>pdf-text</code>, <code>ocr</code> (unreviewed),
+      <code>manual</code> (reviewed) or <code>pending</code>.
     </p>
     <pre
       tabindex="0"
     ><code>{`curl ${Astro.site ?? ""}${withBase("/api/v1/statements/")}${statements[0]?.aph_id ?? "HWK"}.json`}</code></pre>
     <h2>Source code and raw documents</h2>
     <p>
-      The <a href="https://github.com/anucybernetics/peculiar-interests">GitHub repository</a>
-      contains the site's code and the documents we downloaded, stored under <code>raw/</code>.
-      Changes found during nightly updates are committed to git, where you can compare versions.
+      The
+      <a href="https://github.com/anucybernetics/peculiar-interests">GitHub repository</a> contains
+      the site's code and the documents we downloaded, stored under <code>raw/</code>. Changes found
+      during nightly updates are committed to git, where you can compare versions.
     </p>
     <p class="muted small">Site built on {generatedAt.slice(0, 10)}.</p>
   </div>

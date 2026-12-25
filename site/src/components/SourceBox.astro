@@ -46,9 +46,13 @@ const repoRaw = `https://github.com/anucybernetics/peculiar-interests/blob/main/
       <dt>How it was read</dt>
       <dd>
         {METHOD[s.extraction.method]} Parser version {s.extraction.version}.
-        {s.extraction.notes.length > 0 && <ul>
-          {s.extraction.notes.map((n) => <li>{n}</li>)}
-        </ul>}
+        {s.extraction.notes.length > 0 && (
+          <ul>
+            {s.extraction.notes.map((n) => (
+              <li>{n}</li>
+            ))}
+          </ul>
+        )}
       </dd>
     </div>
     <div>

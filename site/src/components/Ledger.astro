@@ -34,9 +34,11 @@ function monthOf(iso: string): string {
     const newMonth = byMonth && (i === 0 || monthOf(entries[i - 1]!.date) !== monthOf(e.date));
     return (
       <>
-        {newMonth && <li class="ledger__month" aria-hidden="true">
-          {monthOf(e.date)}
-        </li>}
+        {newMonth && (
+          <li class="ledger__month" aria-hidden="true">
+            {monthOf(e.date)}
+          </li>
+        )}
         <li class:list={["ledger__row", a.kind]}>
           <time class="ledger__date" datetime={e.date}>
             {formatDate(e.date)}
@@ -53,18 +55,20 @@ function monthOf(iso: string): string {
             )}
           </span>
           <span class="ledger__body">
-            {showPerson && <span class="ledger__who">
-              <PersonLink
-                aph_id={e.aph_id}
-                given_names={e.given_names}
-                family_name={e.family_name}
-                chamber={e.chamber}
-              />
-            </span>}
+            {showPerson && (
+              <span class="ledger__who">
+                <PersonLink
+                  aph_id={e.aph_id}
+                  given_names={e.given_names}
+                  family_name={e.family_name}
+                  chamber={e.chamber}
+                />
+              </span>
+            )}
             <span class="ledger__details">{oneLine(a.details)}</span>
-            {holder && a.holder !== "self" && <span class="ledger__holder muted small"
-              >{holder}</span
-            >}
+            {holder && a.holder !== "self" && (
+              <span class="ledger__holder muted small">{holder}</span>
+            )}
           </span>
         </li>
       </>

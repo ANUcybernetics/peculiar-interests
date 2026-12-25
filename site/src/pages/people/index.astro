@@ -56,34 +56,36 @@ const rows = statements.map((s) => {
         </tr>
       </thead>
       <tbody>
-        {rows.map(({ s, party, place, former, declared, changes }) => <tr
-          data-chamber={s.chamber}
-          data-party={party}
-          data-search={`${s.given_names} ${s.family_name} ${party} ${place}`.toLowerCase()}
-        >
-          <td>
-            <PersonLink
-              aph_id={s.aph_id}
-              given_names={s.given_names}
-              family_name={s.family_name}
-              chamber={s.chamber}
-              surnameFirst
-            />
-          </td>
-          <td>
-            <ChamberMark chamber={s.chamber} />
-          </td>
-          <td>{party}</td>
-          <td>
-            {place}
-            {former && <span class="muted"> (former member)</span>}
-          </td>
-          <td class="num">
-            {s.extraction.method === "pending" ? <span class="muted">pending</span> : declared}
-          </td>
-          <td class="num">{changes}</td>
-          <td class="tnum">{formatDate(s.last_updated)}</td>
-        </tr>)}
+        {rows.map(({ s, party, place, former, declared, changes }) => (
+          <tr
+            data-chamber={s.chamber}
+            data-party={party}
+            data-search={`${s.given_names} ${s.family_name} ${party} ${place}`.toLowerCase()}
+          >
+            <td>
+              <PersonLink
+                aph_id={s.aph_id}
+                given_names={s.given_names}
+                family_name={s.family_name}
+                chamber={s.chamber}
+                surnameFirst
+              />
+            </td>
+            <td>
+              <ChamberMark chamber={s.chamber} />
+            </td>
+            <td>{party}</td>
+            <td>
+              {place}
+              {former && <span class="muted"> (former member)</span>}
+            </td>
+            <td class="num">
+              {s.extraction.method === "pending" ? <span class="muted">pending</span> : declared}
+            </td>
+            <td class="num">{changes}</td>
+            <td class="tnum">{formatDate(s.last_updated)}</td>
+          </tr>
+        ))}
       </tbody>
     </table>
   </div>

@@ -60,26 +60,32 @@ const people = new Set(rows.map((r) => r.s.aph_id)).size;
               <th scope="col">Who</th>
               <th scope="col">Chamber</th>
               {anyHolder && <th scope="col">Held by</th>}
-              {fieldNames.map((f) => <th scope="col">{FIELD_LABELS[f] ?? f}</th>)}
+              {fieldNames.map((f) => (
+                <th scope="col">{FIELD_LABELS[f] ?? f}</th>
+              ))}
             </tr>
           </thead>
           <tbody>
-            {rows.map(({ s, i }) => <tr>
-              <td>
-                <PersonLink
-                  aph_id={s.aph_id}
-                  given_names={s.given_names}
-                  family_name={s.family_name}
-                  chamber={s.chamber}
-                  surnameFirst
-                />
-              </td>
-              <td>
-                <ChamberMark chamber={s.chamber} />
-              </td>
-              {anyHolder && <td class="muted">{HOLDER_LABELS[i.holder]}</td>}
-              {fieldNames.map((f) => <td>{i.fields[f] ?? ""}</td>)}
-            </tr>)}
+            {rows.map(({ s, i }) => (
+              <tr>
+                <td>
+                  <PersonLink
+                    aph_id={s.aph_id}
+                    given_names={s.given_names}
+                    family_name={s.family_name}
+                    chamber={s.chamber}
+                    surnameFirst
+                  />
+                </td>
+                <td>
+                  <ChamberMark chamber={s.chamber} />
+                </td>
+                {anyHolder && <td class="muted">{HOLDER_LABELS[i.holder]}</td>}
+                {fieldNames.map((f) => (
+                  <td>{i.fields[f] ?? ""}</td>
+                ))}
+              </tr>
+            ))}
           </tbody>
         </table>
       </div>
