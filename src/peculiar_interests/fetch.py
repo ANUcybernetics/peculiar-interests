@@ -1,7 +1,7 @@
 """HTTP fetching shared by every source.
 
-aph.gov.au and its Azure API front doors answer plain requests but 403 the
-default python-httpx user agent, so every client here presents a browser UA.
+aph.gov.au and its Azure API front doors answer plain requests but 403 a Python
+client's default user agent, so every client here presents a browser UA.
 The Senate API also throws the odd transient 500 for a single statement, so
 every client retries 5xx responses with backoff before letting one through.
 Downloads are written atomically and hashed so a re-fetch can be compared with
@@ -16,7 +16,7 @@ from collections.abc import Callable, Iterable, Mapping
 from datetime import UTC, datetime
 from pathlib import Path
 
-import httpx
+import httpx2
 from loguru import logger
 
 USER_AGENT = (
@@ -29,12 +29,12 @@ USER_AGENT = (
 RETRY_DELAYS = (2.0, 5.0, 15.0, 30.0)
 
 
-class RetryTransport(httpx.BaseTransport):
+class RetryTransport(httpx2.BaseTransport):
     """Retry 5xx responses from `inner`, sleeping `delays[i]` before retry i."""
 
     def __init__(
         self,
-        inner: httpx.BaseTransport,
+        inner: httpx2.BaseTransport,
         delays: tuple[float, ...] = RETRY_DELAYS,
         sleep: Callable[[float], None] = time.sleep,
     ) -> None:
@@ -42,7 +42,7 @@ class RetryTransport(httpx.BaseTransport):
         self._delays = delays
         self._sleep = sleep
 
-    def handle_request(self, request: httpx.Request) -> httpx.Response:
+    def handle_request(self, request: httpx2.Request) -> httpx2.Response:
         for delay in self._delays:
             response = self._inner.handle_request(request)
             if response.status_code < 500:
@@ -62,13 +62,13 @@ class RetryTransport(httpx.BaseTransport):
 
 
 def client(
-    transport: httpx.BaseTransport | None = None, **headers: str
-) -> httpx.Client:
-    return httpx.Client(
+    transport: httpx2.BaseTransport | None = None, **headers: str
+) -> httpx2.Client:
+    return httpx2.Client(
         headers={"User-Agent": USER_AGENT, **headers},
-        timeout=httpx.Timeout(60.0),
+        timeout=httpx2.Timeout(60.0),
         follow_redirects=True,
-        transport=RetryTransport(transport or httpx.HTTPTransport()),
+        transport=RetryTransport(transport or httpx2.HTTPTransport()),
     )
 
 
@@ -97,7 +97,7 @@ def fetched_at_by_id(
     return {i: fresh if i in changed or i not in previous else previous[i] for i in ids}
 
 
-def download(http: httpx.Client, url: str, dest: Path) -> tuple[str, bool]:
+def download(http: httpx2.Client, url: str, dest: Path) -> tuple[str, bool]:
     """Fetch `url` into `dest`, replacing it only if the bytes changed.
 
     Returns the sha256 of the content and whether `dest` was (re)written.

@@ -35,7 +35,7 @@ from datetime import UTC, date, datetime
 from pathlib import Path
 from typing import Any
 
-import httpx
+import httpx2
 import pdfplumber
 from bs4 import BeautifulSoup
 from loguru import logger
@@ -156,7 +156,7 @@ _MPID_RE = re.compile(r'Parliamentarian\?MPID=(\w+)"[^>]*>([^<]*)<')
 
 
 def _resolve_from_search(
-    http: httpx.Client, family_name: str, given_names: str
+    http: httpx2.Client, family_name: str, given_names: str
 ) -> str | None:
     response = http.get(SEARCH_URL.format(surname=family_name))
     response.raise_for_status()
@@ -170,7 +170,7 @@ def _resolve_from_search(
 
 
 def _resolve_from_openaustralia(
-    http: httpx.Client, family_name: str, given_names: str
+    http: httpx2.Client, family_name: str, given_names: str
 ) -> str | None:
     response = http.get(OPENAUSTRALIA_PEOPLE_CSV)
     response.raise_for_status()
@@ -185,7 +185,7 @@ def _resolve_from_openaustralia(
     return None
 
 
-def resolve_aph_id(http: httpx.Client, family_name: str, given_names: str) -> str:
+def resolve_aph_id(http: httpx2.Client, family_name: str, given_names: str) -> str:
     """Resolve a static-PDF member's aph_id via the APH search page, falling
     back to OpenAustralia's people list (nicknames like "Bob" for "Robert"
     defeat the search page's exact-name matching more often than the CSV's
@@ -206,7 +206,7 @@ def _pdf_text(data: bytes) -> str:
         return "\n".join(page.extract_text() or "" for page in pdf.pages)
 
 
-def _download_stable(http: httpx.Client, url: str, dest: Path) -> tuple[str, bool]:
+def _download_stable(http: httpx2.Client, url: str, dest: Path) -> tuple[str, bool]:
     """Like `fetchlib.download`, but tolerant of an API that re-renders the same
     PDF with different bytes on every request: if the bytes changed but the
     extracted text didn't, keep the committed file so a nightly run doesn't

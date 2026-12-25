@@ -6,7 +6,7 @@ authors = [{ name = "Ben Swift", email = "ben@benswift.me" }]
 requires-python = ">=3.14"
 dependencies = [
   "beautifulsoup4>=4.14",
-  "httpx>=0.28",
+  "httpx2>=2.18.1",
   "loguru>=0.7",
   "lxml>=6.0",
   "pdfplumber>=0.11",
@@ -28,3 +28,6 @@ dev = ["pytest>=9.0", "pytest-xdist>=3.6", "ruff>=0.17", "ty==0.0.97"]
 addopts = "-n auto -m 'not live'"
 markers = ["live: hits aph.gov.au (deselected by default; run with -m live)"]
 testpaths = ["tests"]
+
+[tool.uv]
+exclude-newer = "7 days"
