@@ -116,9 +116,9 @@ describe("buildMentions", () => {
     });
     const mentions = buildMentions([a, b]);
     expect(mentions).toHaveLength(1);
-    expect(mentions[0]!.slug).toBe("westpac");
-    expect(mentions[0]!.rows.map((r) => r.aph_id)).toEqual(["A", "B"]);
-    expect(mentions[0]!.variants).toContain("WESTPAC");
+    expect(mentions[0].slug).toBe("westpac");
+    expect(mentions[0].rows.map((r) => r.aph_id)).toEqual(["A", "B"]);
+    expect(mentions[0].variants).toContain("WESTPAC");
   });
 });
 

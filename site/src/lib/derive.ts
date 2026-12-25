@@ -116,7 +116,7 @@ export function buildMentions(statements: Statement[]): Mention[] {
   return [...groups.entries()]
     .map(([slug, g]) => {
       const variants = [...g.names.entries()].toSorted((a, b) => b[1] - a[1]).map(([n]) => n);
-      return { slug, name: variants[0]!, variants, rows: g.rows };
+      return { slug, name: variants[0], variants, rows: g.rows };
     })
     .toSorted((a, b) => b.rows.length - a.rows.length || a.name.localeCompare(b.name));
 }
@@ -127,7 +127,7 @@ export function mentionPeople(m: Mention): number {
 }
 
 export function countByCategory(statements: Statement[]): Record<Category, number> {
-  const counts = Object.create(null) as Record<Category, number>;
+  const counts: Record<Category, number> = Object.create(null);
   for (const s of statements)
     for (const i of s.interests) counts[i.category] = (counts[i.category] ?? 0) + 1;
   return counts;
@@ -182,7 +182,7 @@ function count(text: string, before: number): number {
   COUNT.lastIndex = 0;
   for (const m of text.matchAll(COUNT)) {
     if (m.index >= before) break;
-    const n = WORD_NUMBERS[m[1]!.toLowerCase()] ?? Number(m[1]);
+    const n = WORD_NUMBERS[m[1].toLowerCase()] ?? Number(m[1]);
     if (n > 1 && n <= 50) return n;
   }
   return 1;
@@ -206,7 +206,7 @@ export function giftValue(details: string): number | null {
     const unit = COUNT_BEFORE.test(before);
     const cued = unit || VALUE_CUE.test(before);
     if (!cued && (text.length > TERSE || !BARE_AFTER.test(after))) continue;
-    let amount = Number(m[1]!.replace(/,/g, ""));
+    let amount = Number(m[1].replace(/,/g, ""));
     if (m[2]) amount *= 1_000_000;
     if (!Number.isFinite(amount) || amount <= 0) continue;
     if (TOTAL_BEFORE.test(before)) totals.push(amount);
