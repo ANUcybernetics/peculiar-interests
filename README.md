@@ -9,6 +9,22 @@ static JSON/CSV API at
 A _Cybernetic Studio_ project by [Ben Swift](https://benswift.me), and a sibling
 of the [Australian Government AI Tracker](https://apsaitracker.app).
 
+## Setup
+
+```sh
+mise install
+mise exec -- uv sync
+cd site && mise exec -- pnpm install
+```
+
+## Usage
+
+```sh
+mise exec -- uv run peculiar run      # fetch, parse, roster, schema, status
+mise exec -- uv run peculiar status   # what we hold; which scans still need a person
+cd site && mise exec -- pnpm dev    # the site, live
+```
+
 ## How it works
 
 - **Senate**: the register's web app is backed by a JSON data service;
@@ -29,12 +45,6 @@ of the [Australian Government AI Tracker](https://apsaitracker.app).
 - The Astro site under `site/` reads `data/` at build time and publishes pages
   per person, per item, per named company or organisation, a ledger of every
   alteration, search, and the static API at `/api/v1/`.
-
-```sh
-mise exec -- uv run peculiar run      # fetch, parse, roster, schema, status
-mise exec -- uv run peculiar status   # what we hold; which scans still need a person
-cd site && mise exec -- pnpm dev    # the site, live
-```
 
 See `AGENTS.md` for the layout and the source endpoints, `PRODUCT.md` and
 `DESIGN.md` for the site's intent.
