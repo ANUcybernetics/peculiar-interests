@@ -1,9 +1,10 @@
 # Peculiar Interests
 
-An open, versioned dataset and website of the registers of interests of
-Australian federal parliamentarians: what every MP and senator has declared they
-own, owe and were given, read from the official House and Senate registers into
-one schema, kept current nightly, and published with a static JSON/CSV API.
+An open, versioned dataset and website of what every Australian federal MP and
+senator has declared they own, owe and were given. It's read every night from
+the official House and Senate registers into one schema, and published with a
+static JSON/CSV API at
+[anucybernetics.github.io/peculiar-interests](https://anucybernetics.github.io/peculiar-interests/).
 
 A _Cybernetic Studio_ project by [Ben Swift](https://benswift.me), and a sibling
 of the [Australian Government AI Tracker](https://apsaitracker.app).
@@ -50,5 +51,5 @@ what is wrong. Corrections to a scanned statement go in `overrides/` (see
 Code: MIT. Dataset (the JSON under `data/` and the site's `/api/v1/` endpoints):
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The register
 documents under `raw/` are the Parliament of Australia's, published under CC
-BY-NC-ND 4.0, and are kept here as evidence of what was extracted rather than
-served from the site.
+BY-NC-ND 4.0. They're kept here as evidence of what was extracted, and the site
+doesn't serve them.
